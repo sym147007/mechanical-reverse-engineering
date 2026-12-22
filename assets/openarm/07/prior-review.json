@@ -1,0 +1,58 @@
+{
+  "model": "81bedac4d101cabe11a79c5b260f6b80fbd89df6e488df6ed085bad62609e289",
+  "difference": {
+    "source": "1bcc4baa7172183606e032a4e2e959444ed6ffa8aceb179a5bfff9e8491a32b4",
+    "candidate": "d01f2178ac3aed599f9cf4a8d83384614783ecc67d0f0d45b446ac7a02d66db7",
+    "bodies": [
+      {
+        "reference": 1,
+        "test": 1,
+        "original_volume": 2963.4152283234303,
+        "test_volume": 2963.4152283234303,
+        "missing": {
+          "volume": 0,
+          "pieces": []
+        },
+        "extra": {
+          "volume": 0,
+          "pieces": []
+        },
+        "balance_mm3": 0.0
+      }
+    ],
+    "status": "待复核"
+  },
+  "relations": {
+    "swConstraintType_COINCIDENT": 17,
+    "swConstraintType_HORIZONTAL": 11,
+    "swConstraintType_VERTICAL": 11,
+    "swConstraintType_DISTANCE": 44,
+    "swConstraintType_DIAMETER": 10
+  },
+  "features": {
+    "FavoriteFolder": 1,
+    "HistoryFolder": 1,
+    "SelectionSetFolder": 1,
+    "SensorFolder": 1,
+    "DocsFolder": 1,
+    "DetailCabinet": 1,
+    "InkMarkupFolder": 1,
+    "EnvFolder": 1,
+    "SolidBodyFolder": 1,
+    "SurfaceBodyFolder": 1,
+    "CommentsFolder": 1,
+    "EqnFolder": 1,
+    "MaterialFolder": 1,
+    "RefPlane": 4,
+    "OriginProfileFeature": 1,
+    "ConfigTableFolder": 1,
+    "ProfileFeature": 11,
+    "Extrusion": 1,
+    "ICE": 10,
+    "Fillet": 2,
+    "RefAxis": 1,
+    "CirPattern": 1
+  },
+  "sketches": 11,
+  "equations": 48
+}

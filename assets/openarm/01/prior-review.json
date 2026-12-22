@@ -1,0 +1,76 @@
+{
+  "model": "4df860f14d78dac6124fe89384038d3f5ef839588833442b44395a5460d53143",
+  "difference": {
+    "source": "61995c6b7571474d9522269f5e5dfeabf1049e08ff3a8d640c2a38c8cdfbeb00",
+    "candidate": "425ca8a6301046c9f7c1dffba397efb09a8a29ad5bec979ee6af86cd097497a4",
+    "bodies": [
+      {
+        "reference": 1,
+        "test": 1,
+        "original_volume": 105549.18765258932,
+        "test_volume": 105549.17418275216,
+        "missing": {
+          "volume": 0,
+          "pieces": []
+        },
+        "extra": {
+          "volume": 0,
+          "pieces": []
+        },
+        "balance_mm3": 0.013469837154843844
+      },
+      {
+        "reference": 2,
+        "test": 2,
+        "original_volume": 69162.9487531006,
+        "test_volume": 69162.88274331564,
+        "missing": {
+          "volume": 0,
+          "pieces": []
+        },
+        "extra": {
+          "volume": 0,
+          "pieces": []
+        },
+        "balance_mm3": 0.06600978496135212
+      }
+    ],
+    "status": "待复核"
+  },
+  "relations": {
+    "swConstraintType_COINCIDENT": 20,
+    "swConstraintType_HORIZONTAL": 17,
+    "swConstraintType_VERTICAL": 17,
+    "swConstraintType_DISTANCE": 529,
+    "swConstraintType_RADIUS": 62,
+    "swConstraintType_DIAMETER": 12
+  },
+  "features": {
+    "FavoriteFolder": 1,
+    "HistoryFolder": 1,
+    "SelectionSetFolder": 1,
+    "SensorFolder": 1,
+    "DocsFolder": 1,
+    "DetailCabinet": 1,
+    "InkMarkupFolder": 1,
+    "EnvFolder": 1,
+    "SolidBodyFolder": 1,
+    "SurfaceBodyFolder": 1,
+    "CommentsFolder": 1,
+    "EqnFolder": 1,
+    "MaterialFolder": 1,
+    "RefPlane": 19,
+    "OriginProfileFeature": 1,
+    "ConfigTableFolder": 1,
+    "ProfileFeature": 17,
+    "Extrusion": 1,
+    "ICE": 16,
+    "Fillet": 4,
+    "MoveCopyBody": 16,
+    "Shell": 2,
+    "CombineBodies": 19,
+    "DeleteBody": 1
+  },
+  "sketches": 17,
+  "equations": 96
+}

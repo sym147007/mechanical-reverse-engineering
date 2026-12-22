@@ -4,11 +4,35 @@
 
 A reusable Codex skill for reconstructing mechanical parts in SOLIDWORKS. Trace dimensions to evidence, test design intent through edits, and assess industrial manufacturing routes. The detailed engineering guides and templates are in Chinese.
 
-[完整工作流程与验收要求](#完整工作流程与验收要求) · [02 样件的验证范围](#02-样件的验证范围) · [安装与调用](#安装与调用) · [下载 v1.1.1 · Download](https://github.com/sym147007/mechanical-reverse-engineering/releases/download/v1.1.1/mechanical-reverse-engineering-v1.1.1.zip) · [English quick start](#english-quick-start)
+[SolidWorks 实例](#在-solidworks-里看重建过程) · [完整工作流程与验收要求](#完整工作流程与验收要求) · [02 样件的验证范围](#02-样件的验证范围) · [安装与调用](#安装与调用) · [下载 v1.2.0 · Download](https://github.com/sym147007/mechanical-reverse-engineering/releases/download/v1.2.0/mechanical-reverse-engineering-v1.2.0.zip) · [English quick start](#english-quick-start)
 
-> **应用范围**　截至 v1.1.1，OpenArm 逐件逆向项目中，只有 **02 相机选配胸甲** 采用了本页展示的机械工程师式原生建模方案。其余零件暂未采用这套完整方案。下文的特征树、改值试验和几何结果均限于 02。案例输入为 STEP，STL 部分提供通用操作方法和独立计算示例。
+> **应用范围**　v1.2.0 以 02 相机选配胸甲为模板，新增 **01 标准胸甲、06 腕部偏置法兰、07 腕部驱动摇臂**。四件均来自 Enactic OpenArm 2.0 的 STEP。各件的重建、改参和复核范围分别记录。STL 章节提供网格反推方法与独立算例。
 
-原型来自 Enactic 开源的 OpenArm 2.0。可以从主项目进入硬件仓库，在 v2 CAD 的 `Hardware / OpenArm 2.0 / Options` 下找到 `OpenArm_2.0_Chest_Cover.STEP`。本项目提供独立重建、推导记录和验证数据。[OpenArm 主项目](https://github.com/enactic/openarm) · [官方硬件与 CAD](https://github.com/enactic/openarm_hardware) · [头部相机装配说明](https://docs.openarm.dev/hardware/openarm-2.0/general/)
+## 在 SolidWorks 里看重建过程
+
+07 的六个螺钉孔等分，但只有五个沉槽向外开口。先在一张草图里定义两轴中心距、法兰半径和臂宽，再拉伸基板。六个通孔共用一组阵列，五个开口共用另一组，臂根那一个单独保留完整沉孔壁。左图为原生草图编辑状态，右图为背面成品。点击图片可放大查看中文特征树。
+
+|07 · 相切母草图|07 · 五个开口和一个封闭沉孔|
+|---|---|
+|![SolidWorks 草图编辑，33 mm 轴距和相切关系](assets/openarm/07/solidworks-sketch.png)|![SolidWorks 摇臂背面及两组原生分度](assets/openarm/07/solidworks.png)|
+
+|01 · 隐藏前壳查看筋、隔板、柱座|06 · D 形止口、分度沉槽和侧孔|
+|---|---|
+|![SolidWorks 标准胸甲后壳内腔与原生树](assets/openarm/01/solidworks-inside.png)|![SolidWorks 腕部偏置法兰与原生树](assets/openarm/06/solidworks-face.png)|
+
+|案例与逐件工艺|可编辑模型|草图完全定义|本次重开复核|
+|---|---|---:|---|
+|[01 标准胸甲](assets/openarm/01/README.md)|[SLDPRT](assets/openarm/01/OpenArm-01.SLDPRT) · [STEP](assets/openarm/01/reopened.step)|22/22|16 次移动或复制、19 次组合均降到 0。34 个有效体截面中 31 个直接符合，1 个解析仲裁，2 个面积差待复查。|
+|[02 相机选配胸甲](references/example-02.md)|[SLDPRT](assets/example-02/rebuilt.SLDPRT) · [STEP](assets/example-02/reopened.step)|25/25|基准案例。选配颈窗与双槽、共享孔轴、72 条相切关系。[验证范围](#02-样件的验证范围)|
+|[06 腕部偏置法兰](assets/openarm/06/README.md)|[SLDPRT](assets/openarm/06/OpenArm-06.SLDPRT) · [STEP](assets/openarm/06/reopened.step)|9/9|两组阵列，方程项 104→52。16/16 截面在预设复查线内。|
+|[07 腕部驱动摇臂](assets/openarm/07/README.md)|[SLDPRT](assets/openarm/07/OpenArm-07.SLDPRT) · [STEP](assets/openarm/07/reopened.step)|8/8|母体改成一次拉伸，方程项 48→26。19/19 截面在预设复查线内。|
+
+三件新模型的名义重开和改值恢复重开均逐体双向互减无残体。共完成 36 组改参，复量 636 项几何量。01 首次减薄时，后筋多出两个面，追溯到起点深度的偏置符号。改正父方程后，两档壁厚均恢复预期拓扑。另有 X=71.413 mm 前后壳单环面积差 0.01748、0.01894 mm²，高于预设复查线 0.01 mm²。原始异常与追加复核一并公开。四件处于设计评审阶段，制造放行还需要装配、材料、公差、刀模和首件证据。[01 的排查记录](assets/openarm/01/README.md#验收范围)
+
+**复现新案例**　从源总装提取局部实体和逐面证据，逐件阅读尺寸反推与工序表，运行原生建模脚本，再做几何、剖面、改值、恢复与重开复核。脚本针对这三件的实际设计关系编写，其他零件按下方十二步重新推导。[操作说明与源程序](assets/openarm/README.md) · [验证计划](assets/openarm/plan.md) · [试验输入](assets/openarm/plan.json)
+
+
+01、06、07 来自 OpenArm 2.0 的主总装。02 使用单独的选配文件。可以从主项目进入硬件仓库，在 v2 CAD 的 `Hardware / OpenArm 2.0 / Options` 下找到 `OpenArm_2.0_Chest_Cover.STEP`。本项目提供独立重建、推导记录和验证数据。[OpenArm 主项目](https://github.com/enactic/openarm) · [官方硬件与 CAD](https://github.com/enactic/openarm_hardware) · [头部相机装配说明](https://docs.openarm.dev/hardware/openarm-2.0/general/)
 
 ## 完整工作流程与验收要求
 
@@ -203,6 +227,8 @@ A reusable Codex skill for reconstructing mechanical parts in SOLIDWORKS. Trace 
 
 ## 02 样件的验证范围
 
+![02 相机版的颈窗和前壳，SolidWorks 原生特征树](assets/example-02/solidworks.png)
+
 以下均为 **02 相机选配胸甲** 的记录。对照对象是同一零件的上一候选。原型取自 [Enactic OpenArm](https://github.com/enactic/openarm) 的 [硬件项目](https://github.com/enactic/openarm_hardware)。
 
 |检查项|02 实际结果|结论边界|
@@ -242,7 +268,7 @@ A reusable Codex skill for reconstructing mechanical parts in SOLIDWORKS. Trace 
 
 ## English quick start
 
-**Case coverage.** Only part 02, the optional camera chest cover, has been rebuilt using the full engineer-oriented feature strategy in this OpenArm project. Other parts have yet to adopt it. The worked CAD case uses STEP. The STL guide uses a separate numerical example. [Enactic OpenArm](https://github.com/enactic/openarm) · [Original hardware](https://github.com/enactic/openarm_hardware)
+**Case coverage.** The original camera cover (02) is joined by the standard cover (01), offset flange (06) and drive rocker (07). The new cases include native parts, STEP exports, build scripts and 36 edit trials. Two section areas on part 01 still require review. All four STEP cases are at design review. [Reproduction guide](assets/openarm/README.md). The STL guide uses a separate numerical example. [Enactic OpenArm](https://github.com/enactic/openarm) · [Original hardware](https://github.com/enactic/openarm_hardware)
 
 The skill connects source faces and mesh regions to driving dimensions, editable sketches, manufacturing operations and verification. The case shows how to share an axis across two covers while keeping hole diameters independent, trace missing material to a parent sketch and check changes that can cancel each other out.
 

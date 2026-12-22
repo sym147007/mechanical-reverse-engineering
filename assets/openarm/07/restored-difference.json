@@ -1,0 +1,22 @@
+{
+  "source": "1bcc4baa7172183606e032a4e2e959444ed6ffa8aceb179a5bfff9e8491a32b4",
+  "candidate": "f5ffc86b46cd2f5a60ba5cfb9afbb23d70577b75c567e204a1c4a8a84d5bdb16",
+  "bodies": [
+    {
+      "reference": 1,
+      "test": 1,
+      "original_volume": 2963.4152283234303,
+      "test_volume": 2963.4152283234293,
+      "missing": {
+        "volume": 0,
+        "pieces": []
+      },
+      "extra": {
+        "volume": 0,
+        "pieces": []
+      },
+      "balance_mm3": 9.094947017729282e-13
+    }
+  ],
+  "status": "逐体互减无残体，剖面及编辑另判"
+}

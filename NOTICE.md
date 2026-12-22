@@ -18,3 +18,5 @@ Source Location: https://github.com/sym147007/mechanical-reverse-engineering
 2026-12-22 — Version 1.1.0 documents SolidWorks handoff criteria, STEP and STL inference, and the scope of the single OpenArm case. It adds a face-level calculation and a geometry record template. [Enactic OpenArm](https://github.com/enactic/openarm) · [OpenArm Hardware](https://github.com/enactic/openarm_hardware)
 
 2026-12-22 — Version 1.1.1 publishes the full twelve-stage workflow, decision criteria, handoff requirements and measured scope of the OpenArm 02 case directly in the repository README.
+
+2026-12-22 — Version 1.2.0 adds native SOLIDWORKS reconstructions of `chest_cover`, `J7_A` and `J7_E` derived from Enactic OpenArm 2.0. The [case directory](assets/openarm/README.md) contains the extracted source geometry, editable parts, STEP exports, assembly extraction and modelling scripts, edit trials, section records and manufacturing analyses. The screenshots show local SOLIDWORKS sessions. Artwork on the chest covers comes from the upstream design. The three new cases use the main assembly, while 02 uses the optional camera STEP. [Source and licence](LICENSE.txt)

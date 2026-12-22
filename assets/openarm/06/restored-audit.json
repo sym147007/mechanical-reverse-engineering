@@ -1,0 +1,882 @@
+{
+  "features": [
+    {
+      "type": "FavoriteFolder",
+      "name": "收藏",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "HistoryFolder",
+      "name": "历史记录"
+    },
+    {
+      "type": "SelectionSetFolder",
+      "name": "选择集",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "SensorFolder",
+      "name": "传感器",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "DocsFolder",
+      "name": "设计活页夹",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "DetailCabinet",
+      "name": "注解",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "InkMarkupFolder",
+      "name": "标注",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "EnvFolder",
+      "name": "光源与相机",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "SolidBodyFolder",
+      "name": "实体",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "SurfaceBodyFolder",
+      "name": "曲面实体",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "CommentsFolder",
+      "name": "备注"
+    },
+    {
+      "type": "EqnFolder",
+      "name": "方程式",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "MaterialFolder",
+      "name": "材质 <未指定>",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "RefPlane",
+      "name": "前视基准面",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "RefPlane",
+      "name": "上视基准面",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "RefPlane",
+      "name": "右视基准面",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "OriginProfileFeature",
+      "name": "原点",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ConfigTableFolder",
+      "name": "Tables",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "车削圆坯定位",
+      "constraint": 3,
+      "segments": 3,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "Extrusion",
+      "name": "车削圆坯",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "RefAxis",
+      "name": "车削分度轴",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "扁方边界",
+      "constraint": 3,
+      "segments": 6,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "侧面扁方",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "CirPattern",
+      "name": "对侧扁方",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "Fillet",
+      "name": "扁方过渡",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "止口相切轮廓",
+      "constraint": 3,
+      "segments": 6,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "D形通口",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "Fillet",
+      "name": "直壁与平边过渡",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "内台肩通孔定位",
+      "constraint": 3,
+      "segments": 3,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "内台肩通孔",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "Fillet",
+      "name": "台肩交界圆角",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "背面定位口定位",
+      "constraint": 3,
+      "segments": 3,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "背面定位口",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "Fillet",
+      "name": "背口交界圆角",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "轴向安装孔定位",
+      "constraint": 3,
+      "segments": 3,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "轴向安装孔",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "RefPlane",
+      "name": "沉槽端面",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "开放沉槽轮廓",
+      "constraint": 3,
+      "segments": 7,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "开放沉槽",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "CirPattern",
+      "name": "三组孔槽等分",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "Fillet",
+      "name": "槽口过渡",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "侧钻方向线",
+      "constraint": 3,
+      "segments": 3,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "RefPlane",
+      "name": "侧钻基准面",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "双侧钻孔布局",
+      "constraint": 3,
+      "segments": 4,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "两侧径向孔",
+      "error": 0,
+      "warning": false
+    }
+  ],
+  "bodies": [
+    {
+      "name": "两侧径向孔",
+      "volume_mm3": 10250.681218002737,
+      "area_mm2": 5634.335371590265,
+      "center_mm": [
+        -1.0684827611941508,
+        -1.1913971179586378,
+        4.207965706189948
+      ],
+      "faces": 49
+    }
+  ],
+  "sketches": [
+    {
+      "name": "车削圆坯定位",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 4,
+        "swConstraintType_DIAMETER": 1
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 2,
+          "value_si": 0.001004201753
+        },
+        "D4": {
+          "driven_state": 2,
+          "value_si": 0.0019284169866000003
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.057
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "扁方边界",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_PERPENDICULAR": 3,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 7
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.027260663145936018
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.00950122440821682
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.02552293596590921
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 0.010423140180090539
+        },
+        "D7": {
+          "driven_state": 2,
+          "value_si": 0.0034999999999999966
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "止口相切轮廓",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_TANGENT": 2,
+        "swConstraintType_PERPENDICULAR": 2,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 6,
+        "swConstraintType_RADIUS": 1
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.001004201753
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.0019284169866000003
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.0202
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 0.00017331253477293222
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.0075
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "内台肩通孔定位",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 4,
+        "swConstraintType_DIAMETER": 1
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.001004201753
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.0019284169866000003
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.03689207052000001
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "背面定位口定位",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 4,
+        "swConstraintType_DIAMETER": 1
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.001004201753
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.0019284169866000003
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.0404
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "轴向安装孔定位",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 4,
+        "swConstraintType_DIAMETER": 1
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.0031763607280335
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.022977038748784248
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.0034
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "开放沉槽轮廓",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_TANGENT": 2,
+        "swConstraintType_PERPENDICULAR": 2,
+        "swConstraintType_PARALLEL": 1,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 7,
+        "swConstraintType_RADIUS": 1
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.0031763607280335
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.022977038748784248
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.00325
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 0.001004201753
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.0019284169866000003
+        },
+        "D8": {
+          "driven_state": 2,
+          "value_si": 0.005999999999999999
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "侧钻方向线",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 4
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 2,
+          "value_si": 0.019924364588307354
+        },
+        "D4": {
+          "driven_state": 2,
+          "value_si": 0.0017377271800268067
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "双侧钻孔布局",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 6,
+        "swConstraintType_DIAMETER": 2
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.00525
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.00608387272
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.0025000000000000005
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 0.00525
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.00241612728
+        },
+        "D8": {
+          "driven_state": 1,
+          "value_si": 0.0025000000000000005
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    }
+  ],
+  "relations": {
+    "swConstraintType_COINCIDENT": 9,
+    "swConstraintType_HORIZONTAL": 9,
+    "swConstraintType_VERTICAL": 9,
+    "swConstraintType_DISTANCE": 46,
+    "swConstraintType_DIAMETER": 6,
+    "swConstraintType_PERPENDICULAR": 7,
+    "swConstraintType_TANGENT": 4,
+    "swConstraintType_RADIUS": 2,
+    "swConstraintType_PARALLEL": 1
+  },
+  "body_check": [
+    1
+  ],
+  "equations": 52,
+  "revision": "32.0.1",
+  "configuration": "默认",
+  "error": 0,
+  "warning": 0,
+  "checks": [
+    {
+      "feature": "定位口",
+      "expected": [
+        -1.004201753,
+        -1.9284169866,
+        20.2
+      ],
+      "actual": [
+        -1.004201753,
+        -1.9284169866,
+        20.2
+      ],
+      "error": 0.0
+    },
+    {
+      "feature": "台肩",
+      "expected": [
+        -1.004201753,
+        -1.9284169866,
+        18.446035258477295
+      ],
+      "actual": [
+        -1.004201753,
+        -1.9284169866,
+        18.446035258477295
+      ],
+      "error": 0.0
+    },
+    {
+      "feature": "平边过渡",
+      "expected": [
+        -20.215525798328112,
+        2.4750997912582187,
+        1.4439343144677608
+      ],
+      "actual": [
+        -20.21552579832811,
+        2.4750997912582164,
+        1.4439343144677608
+      ],
+      "error": 4.189529226675416e-15
+    },
+    {
+      "feature": "平边过渡",
+      "expected": [
+        17.15474329775041,
+        5.734392304469967,
+        1.4439343144677608
+      ],
+      "actual": [
+        17.154743297750407,
+        5.734392304469959,
+        1.4439343144677608
+      ],
+      "error": 8.747542958250513e-15
+    },
+    {
+      "feature": "Z面",
+      "expected": [
+        0
+      ],
+      "actual": [
+        0.0
+      ],
+      "error": 0.0
+    },
+    {
+      "feature": "Z面",
+      "expected": [
+        2
+      ],
+      "actual": [
+        2.0
+      ],
+      "error": 0.0
+    },
+    {
+      "feature": "Z面",
+      "expected": [
+        3.5
+      ],
+      "actual": [
+        3.5000000000000004
+      ],
+      "error": 4.440892098500626e-16
+    },
+    {
+      "feature": "Z面",
+      "expected": [
+        8.5
+      ],
+      "actual": [
+        8.5
+      ],
+      "error": 0.0
+    },
+    {
+      "feature": "侧钻高度及半径",
+      "expected": [
+        5.25,
+        1.25
+      ],
+      "actual": [
+        5.25,
+        1.2500000000000002
+      ],
+      "error": 2.220446049250313e-16
+    },
+    {
+      "feature": "安装通孔",
+      "expected": [
+        -3.176360728033506,
+        22.977038748784196,
+        1.7
+      ],
+      "actual": [
+        -3.1763607280335,
+        22.97703874878425,
+        1.7
+      ],
+      "error": 5.3652152269517314e-14
+    },
+    {
+      "feature": "沉座",
+      "expected": [
+        -3.176360728033506,
+        22.977038748784196,
+        3.25
+      ],
+      "actual": [
+        -3.1763607280335,
+        22.97703874878425,
+        3.2500000000000004
+      ],
+      "error": 5.3653990144049654e-14
+    },
+    {
+      "feature": "安装通孔",
+      "expected": [
+        -21.486879625154806,
+        -16.26228970772948,
+        1.7
+      ],
+      "actual": [
+        -21.486879625154852,
+        -16.26228970772951,
+        1.7
+      ],
+      "error": 5.6173335497227215e-14
+    },
+    {
+      "feature": "沉座",
+      "expected": [
+        -21.486879625154806,
+        -16.26228970772948,
+        3.25
+      ],
+      "actual": [
+        -21.486879625154852,
+        -16.26228970772951,
+        3.2500000000000004
+      ],
+      "error": 5.617509088653398e-14
+    },
+    {
+      "feature": "安装通孔",
+      "expected": [
+        21.65063509418831,
+        -12.500000000854717,
+        1.7
+      ],
+      "actual": [
+        21.650635094188363,
+        -12.500000000854744,
+        1.7
+      ],
+      "error": 5.958081967793455e-14
+    },
+    {
+      "feature": "沉座",
+      "expected": [
+        21.65063509418831,
+        -12.500000000854717,
+        3.25
+      ],
+      "actual": [
+        21.650635094188363,
+        -12.500000000854744,
+        3.2500000000000004
+      ],
+      "error": 5.958247467771759e-14
+    }
+  ],
+  "step": "b541c3739ee6713d5f033935140e5496ce1db0f3634b45d72d19a99cdd1d4a84",
+  "model": "dd749b8e08dda45cf4252702afab8b367fcf1025f3a11dc83c926881fc5e6e01"
+}
