@@ -1,0 +1,37 @@
+{
+  "source": "c844eb321147623900ee67939c36e4f4e182238a798a47a61ee942dbfb62fde2",
+  "candidate": "3f077c8d4a5a0aec991614401d9eba67f33b8c9cc7351df0d03aa724628106f8",
+  "bodies": [
+    {
+      "reference": 1,
+      "test": 1,
+      "original_volume": 7992.5275939,
+      "test_volume": 7992.527597271087,
+      "missing": {
+        "volume": 0,
+        "pieces": []
+      },
+      "extra": {
+        "volume": 0,
+        "pieces": []
+      },
+      "balance_mm3": 3.3710866773617454e-06
+    },
+    {
+      "reference": 2,
+      "test": 2,
+      "original_volume": 10700.137441971192,
+      "test_volume": 10700.13745016289,
+      "missing": {
+        "volume": 0,
+        "pieces": []
+      },
+      "extra": {
+        "volume": 0,
+        "pieces": []
+      },
+      "balance_mm3": 8.19169872556813e-06
+    }
+  ],
+  "status": "逐体互减无残体，剖面及编辑另判"
+}

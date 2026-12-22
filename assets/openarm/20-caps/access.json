@@ -1,0 +1,1030 @@
+{
+  "source": "14b097ac50ac85036c22bc513abf9445d6bb2401993b513b6f3a738ef5e8c1af",
+  "candidate": "9241d935c13b75066460773e27418c4dcaeac5b228e70d27a3215904f381ab65",
+  "tests": [
+    {
+      "version": "source",
+      "feature": "B1 环腔",
+      "origin": [
+        2.625,
+        0.0,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "source",
+      "feature": "B1 环腔",
+      "origin": [
+        -0.13822604694595242,
+        10.312499999999998,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "source",
+      "feature": "B1 环腔",
+      "origin": [
+        -7.687499999999998,
+        17.861773953054048,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "source",
+      "feature": "B1 环腔",
+      "origin": [
+        -18.0,
+        20.625,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "source",
+      "feature": "B1 环腔",
+      "origin": [
+        -28.312499999999993,
+        17.861773953054048,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "source",
+      "feature": "B1 环腔",
+      "origin": [
+        -35.86177395305405,
+        10.312499999999998,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "source",
+      "feature": "B1 环腔",
+      "origin": [
+        -38.625,
+        2.525834023241416e-15,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "source",
+      "feature": "B1 环腔",
+      "origin": [
+        -35.86177395305405,
+        -10.312500000000002,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "source",
+      "feature": "B1 环腔",
+      "origin": [
+        -28.312500000000007,
+        -17.861773953054044,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "source",
+      "feature": "B1 环腔",
+      "origin": [
+        -18.000000000000004,
+        -20.625,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "source",
+      "feature": "B1 环腔",
+      "origin": [
+        -7.687499999999998,
+        -17.861773953054048,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "source",
+      "feature": "B1 环腔",
+      "origin": [
+        -0.13822604694595952,
+        -10.312500000000009,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "source",
+      "feature": "B2 通孔",
+      "origin": [
+        0,
+        -17.75,
+        -57.5
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 1.6,
+          "interval": [
+            0,
+            28
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 8,
+          "interval": [
+            28,
+            80
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "source",
+      "feature": "B2 沉孔",
+      "origin": [
+        0,
+        -17.75,
+        -60.5
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 3,
+          "interval": [
+            0,
+            24
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 8,
+          "interval": [
+            24,
+            80
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "source",
+      "feature": "B2 通孔",
+      "origin": [
+        0,
+        17.75,
+        -57.5
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 1.6,
+          "interval": [
+            0,
+            28
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 8,
+          "interval": [
+            28,
+            80
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "source",
+      "feature": "B2 沉孔",
+      "origin": [
+        0,
+        17.75,
+        -60.5
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 3,
+          "interval": [
+            0,
+            24
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 8,
+          "interval": [
+            24,
+            80
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "reopened",
+      "feature": "B1 环腔",
+      "origin": [
+        2.625,
+        0.0,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "reopened",
+      "feature": "B1 环腔",
+      "origin": [
+        -0.13822604694595242,
+        10.312499999999998,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "reopened",
+      "feature": "B1 环腔",
+      "origin": [
+        -7.687499999999998,
+        17.861773953054048,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "reopened",
+      "feature": "B1 环腔",
+      "origin": [
+        -18.0,
+        20.625,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "reopened",
+      "feature": "B1 环腔",
+      "origin": [
+        -28.312499999999993,
+        17.861773953054048,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "reopened",
+      "feature": "B1 环腔",
+      "origin": [
+        -35.86177395305405,
+        10.312499999999998,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "reopened",
+      "feature": "B1 环腔",
+      "origin": [
+        -38.625,
+        2.525834023241416e-15,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "reopened",
+      "feature": "B1 环腔",
+      "origin": [
+        -35.86177395305405,
+        -10.312500000000002,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "reopened",
+      "feature": "B1 环腔",
+      "origin": [
+        -28.312500000000007,
+        -17.861773953054044,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "reopened",
+      "feature": "B1 环腔",
+      "origin": [
+        -18.000000000000004,
+        -20.625,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "reopened",
+      "feature": "B1 环腔",
+      "origin": [
+        -7.687499999999998,
+        -17.861773953054048,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "reopened",
+      "feature": "B1 环腔",
+      "origin": [
+        -0.13822604694595952,
+        -10.312500000000009,
+        6
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 4,
+          "interval": [
+            0,
+            22
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 10,
+          "interval": [
+            22,
+            72
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "reopened",
+      "feature": "B2 通孔",
+      "origin": [
+        0,
+        -17.75,
+        -57.5
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 1.6,
+          "interval": [
+            0,
+            28
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 8,
+          "interval": [
+            28,
+            80
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "reopened",
+      "feature": "B2 沉孔",
+      "origin": [
+        0,
+        -17.75,
+        -60.5
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 3,
+          "interval": [
+            0,
+            24
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 8,
+          "interval": [
+            24,
+            80
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "reopened",
+      "feature": "B2 通孔",
+      "origin": [
+        0,
+        17.75,
+        -57.5
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 1.6,
+          "interval": [
+            0,
+            28
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 8,
+          "interval": [
+            28,
+            80
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "version": "reopened",
+      "feature": "B2 沉孔",
+      "origin": [
+        0,
+        17.75,
+        -60.5
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "segments": [
+        {
+          "radius": 3,
+          "interval": [
+            0,
+            24
+          ],
+          "intersection_mm3": 0
+        },
+        {
+          "radius": 8,
+          "interval": [
+            24,
+            80
+          ],
+          "intersection_mm3": 0
+        }
+      ]
+    }
+  ]
+}

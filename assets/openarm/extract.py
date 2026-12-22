@@ -17,7 +17,8 @@ from OCP.BRepAdaptor import BRepAdaptor_Curve, BRepAdaptor_Surface
 from OCP.BRepCheck import BRepCheck_Analyzer
 from OCP.BRepTools import BRepTools
 from OCP.TopAbs import TopAbs_EDGE, TopAbs_SOLID, TopAbs_FACE
-from OCP.TopoDS import TopoDS
+from OCP.TopoDS import TopoDS, TopoDS_Compound
+from OCP.BRep import BRep_Builder
 from OCP.IFSelect import IFSelect_RetDone
 
 
@@ -56,7 +57,9 @@ def face_record(shape, number):
         if info["kind"] == "Circle":
             circle = curve.Circle()
             info.update(
-                R=circle.Radius(), center=vec(circle.Location()), axis=vec(circle.Axis().Direction())
+                R=circle.Radius(),
+                center=vec(circle.Location()),
+                axis=vec(circle.Axis().Direction()),
             )
         edges.append(info)
     entry["edges"] = edges
@@ -128,14 +131,36 @@ def artwork(folder):
     dump(
         folder / "mark.json",
         dict(
-            source=sha(folder / "source.brep"), depth=1, normal=normal, regions=regions, volume=volume
+            source=sha(folder / "source.brep"),
+            depth=1,
+            normal=normal,
+            regions=regions,
+            volume=volume,
         ),
     )
 
 
+def end_caps(shape):
+    solids = list(children(shape, TopAbs_SOLID))
+    assert len(solids) == 4
+    rear, front = solids[:2]
+    assert abs(bounds(rear)[5] - 8) < 1e-5 and abs(bounds(front)[2] + 69) < 1e-5
+    builder = BRep_Builder()
+    compound = TopoDS_Compound()
+    builder.MakeCompound(compound)
+    for body in (rear, front):
+        builder.Add(compound, body)
+    return compound
+
+
 def extract(path, output):
     identity = sha(path)
-    assert identity == read(BASE / "01/source.json")["sha256"], "Different assembly version"
+    cases = [
+        number
+        for number in ("01", "06", "07", "20-caps", "21-caps")
+        if read(BASE / number / "source.json")["sha256"] == identity
+    ]
+    assert cases, "Unknown input version"
     output.mkdir(parents=True, exist_ok=False)
     reader = STEPCAFControl_Reader()
     assert reader.ReadStream("main.step", io.BytesIO(path.read_bytes())) == IFSelect_RetDone
@@ -152,12 +177,14 @@ def extract(path, output):
             key = name.Get().ToExtString()
             labelled[key] = tool.GetShape_s(label)
     print("Definitions", len(labelled), flush=True)
-    for n in ("01", "06", "07"):
+    for n in cases:
         folder = output / n
         folder.mkdir()
         reference = read(BASE / n / "source.json")
         name = reference["part"]
         shape = labelled[name]
+        if n.endswith("-caps"):
+            shape = end_caps(shape)
         data = report(shape, True)
         assert all(b["valid"] for b in data)
         assert [b["count"] for b in data] == [b["count"] for b in reference["bodies"]]

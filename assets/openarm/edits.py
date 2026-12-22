@@ -4,8 +4,8 @@ import sys
 import shutil
 from pathlib import Path
 import pythoncom
-from native import BASE, sha, read, dump, call, opened, session, status
-from build import inspect, export_step
+from native import sha, read, dump, call, opened, session, status
+from build import inspect, export_step, plan_file
 
 
 def measure(doc, number, values):
@@ -37,7 +37,23 @@ def measure(doc, number, values):
     def hole(label, x, y, r):
         check(label, [x, y, r], [[p[0], p[1], p[6]] for p in cylinders if abs(p[5]) > 0.99999999])
 
-    if number == "01":
+    if number in ("20-caps", "21-caps"):
+        hand = 1 if number.startswith("20") else -1
+
+        def x_at(x):
+            return x if hand == 1 else -1.6 - x
+
+        ring = values["B1_Ring_R_Out"]
+        hole("定位环外壁", x_at(-18), 0, ring)
+        hole("定位环内壁", x_at(-18), 0, ring - 2)
+        for sign in (-1, 1):
+            plane(0, x_at(sign * values["B2_Web_T"] / 2))
+        for sign in [-1, 1]:
+            y = sign * values["Boss_Front_Y"]
+            hole("柱座", x_at(0), y, 5)
+            hole("通孔", x_at(0), y, values["R_M3_Clear"])
+            hole("沉孔", x_at(0), y, values["R_M3_Cbore"])
+    elif number == "01":
         from cover import posts
 
         for side in (-1, 1):
@@ -105,9 +121,9 @@ def run(sw, number, directory):
     trial = directory / "trial.SLDPRT"
     assert not trial.exists()
     shutil.copyfile(original, trial)
-    plan = read(BASE / "plan.json")[number]
+    plan = read(plan_file(number))[number]
     nominal = {key: pair[0] for key, pair in plan["changes"].items()}
-    results = dict(model=sha(original), plan=sha(BASE / "plan.json"), tests=[])
+    results = dict(model=sha(original), plan=sha(plan_file(number)), tests=[])
 
     def bodies(doc):
         return sorted(status(doc)["bodies"], key=lambda b: b["center_mm"][2])

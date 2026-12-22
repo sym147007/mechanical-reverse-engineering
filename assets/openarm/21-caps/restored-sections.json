@@ -1,0 +1,470 @@
+{
+  "source": "c844eb321147623900ee67939c36e4f4e182238a798a47a61ee942dbfb62fde2",
+  "step": "97f91d1129f613c696d9b592618453110e5581c9eb56acff5306e9bfcca7c44e",
+  "plan": "8594331593b83cb489f2501781d68cc14b4726cbb96cdc53deb61fbfc9362936",
+  "rows": [
+    {
+      "group": "focus",
+      "source_body": 1,
+      "axis": "X",
+      "level": 42.4,
+      "original": [
+        123.9015390693369
+      ],
+      "rebuilt": [
+        123.90153906933654
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 3.694822225952521e-13,
+      "sampled_hausdorff": 8.260059303211165e-14
+    },
+    {
+      "group": "focus",
+      "source_body": 1,
+      "axis": "X",
+      "level": 16.4,
+      "original": [
+        161.49353966561785
+      ],
+      "rebuilt": [
+        161.49353966561807
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 2.2737367544323206e-13,
+      "sampled_hausdorff": 1.0658141036401503e-14
+    },
+    {
+      "group": "focus",
+      "source_body": 1,
+      "axis": "X",
+      "level": -1.6,
+      "original": [
+        103.66411674435354
+      ],
+      "rebuilt": [
+        103.66411674435358
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 4.263256414560601e-14,
+      "sampled_hausdorff": 2.864289338439558e-14
+    },
+    {
+      "group": "focus",
+      "source_body": 1,
+      "axis": "Y",
+      "level": -24.5,
+      "original": [
+        84.05678757929869
+      ],
+      "rebuilt": [
+        84.05678757929854
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 1.4210854715202004e-13,
+      "sampled_hausdorff": 2.1060319179929678e-14
+    },
+    {
+      "group": "focus",
+      "source_body": 1,
+      "axis": "Y",
+      "level": -17.75,
+      "original": [
+        104.3124432453248
+      ],
+      "rebuilt": [
+        104.3124432453248
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 0.0,
+      "sampled_hausdorff": 2.3832327871173822e-14
+    },
+    {
+      "group": "focus",
+      "source_body": 1,
+      "axis": "Y",
+      "level": -3.25,
+      "original": [
+        161.62008345097212
+      ],
+      "rebuilt": [
+        161.6200834509719
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 2.2737367544323206e-13,
+      "sampled_hausdorff": 2.467793789664406e-14
+    },
+    {
+      "group": "focus",
+      "source_body": 1,
+      "axis": "Y",
+      "level": 0.83,
+      "original": [
+        161.4999981756233
+      ],
+      "rebuilt": [
+        161.49999817562318
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 1.1368683772161603e-13,
+      "sampled_hausdorff": 1.551136925266137e-14
+    },
+    {
+      "group": "focus",
+      "source_body": 1,
+      "axis": "Y",
+      "level": 17.75,
+      "original": [
+        119.98548778332395
+      ],
+      "rebuilt": [
+        119.98548778332378
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 1.7053025658242404e-13,
+      "sampled_hausdorff": 2.2469334198890888e-14
+    },
+    {
+      "group": "focus",
+      "source_body": 1,
+      "axis": "Z",
+      "level": 2.5,
+      "original": [
+        315.99864203604966,
+        510.70515574919204,
+        683.4927516966327
+      ],
+      "rebuilt": [
+        315.99864117101725,
+        510.7051557491908,
+        683.4927516966292
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 8.650324048176117e-07,
+      "sampled_hausdorff": 2.1625906003268124e-07
+    },
+    {
+      "group": "focus",
+      "source_body": 1,
+      "axis": "Z",
+      "level": 4.153,
+      "original": [
+        315.99864203604966,
+        510.70515574919204,
+        683.4927516966327
+      ],
+      "rebuilt": [
+        315.99864117101725,
+        510.7051557491908,
+        683.4927516966292
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 8.650324048176117e-07,
+      "sampled_hausdorff": 2.1625906003268124e-07
+    },
+    {
+      "group": "holdout",
+      "source_body": 1,
+      "axis": "Z",
+      "level": 3.187,
+      "original": [
+        315.99864203604966,
+        510.70515574919204,
+        683.4927516966327
+      ],
+      "rebuilt": [
+        315.99864117101725,
+        510.7051557491908,
+        683.4927516966292
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 8.650324048176117e-07,
+      "sampled_hausdorff": 2.1625906003268124e-07
+    },
+    {
+      "group": "holdout",
+      "source_body": 1,
+      "axis": "Y",
+      "level": -11.827,
+      "original": [
+        12.234285845651526,
+        165.11236801077712
+      ],
+      "rebuilt": [
+        12.234284010632535,
+        165.11236801077712
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 1.8350189900928626e-06,
+      "sampled_hausdorff": 3.058364939079192e-07
+    },
+    {
+      "group": "holdout",
+      "source_body": 1,
+      "axis": "Y",
+      "level": 6.741,
+      "original": [
+        162.56687394820415
+      ],
+      "rebuilt": [
+        162.56687394820415
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 0.0,
+      "sampled_hausdorff": 1.724530548492318e-14
+    },
+    {
+      "group": "focus",
+      "source_body": 2,
+      "axis": "X",
+      "level": 16.4,
+      "original": [
+        121.0342917352885
+      ],
+      "rebuilt": [
+        121.0342917352886
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 9.947598300641403e-14,
+      "sampled_hausdorff": 2.4868995751603507e-14
+    },
+    {
+      "group": "focus",
+      "source_body": 2,
+      "axis": "X",
+      "level": -1.6,
+      "original": [
+        58.12754403104164,
+        58.127544031041666,
+        232.47079632679478
+      ],
+      "rebuilt": [
+        58.12754403104171,
+        58.12754403104175,
+        232.47079632679367
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 1.1084466677857563e-12,
+      "sampled_hausdorff": 3.351623381340333e-14
+    },
+    {
+      "group": "focus",
+      "source_body": 2,
+      "axis": "X",
+      "level": -42.853300000000004,
+      "original": [
+        46.38421262718137
+      ],
+      "rebuilt": [
+        46.38421262370029
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 3.4810767601811676e-09,
+      "sampled_hausdorff": 5.026081404681311e-06
+    },
+    {
+      "group": "focus",
+      "source_body": 2,
+      "axis": "Y",
+      "level": -24.5,
+      "original": [
+        568.9344217330715
+      ],
+      "rebuilt": [
+        568.9344217445181
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 1.144655925600091e-08,
+      "sampled_hausdorff": 9.976486203049644e-05
+    },
+    {
+      "group": "focus",
+      "source_body": 2,
+      "axis": "Y",
+      "level": -17.75,
+      "original": [
+        90.88938891492256,
+        90.88991983491317
+      ],
+      "rebuilt": [
+        90.88938891492994,
+        90.88991983492059
+      ],
+      "source_diagnostic": {
+        "method": "bounded planar common",
+        "axes": "XZ",
+        "lands": 2
+      },
+      "rebuilt_diagnostic": {
+        "method": "bounded planar common",
+        "axes": "XZ",
+        "lands": 2
+      },
+      "chord": 0.0001,
+      "max_area_delta": 7.418066161335446e-12,
+      "sampled_hausdorff": 5.801325817894889e-09
+    },
+    {
+      "group": "focus",
+      "source_body": 2,
+      "axis": "Y",
+      "level": -3.25,
+      "original": [
+        182.21217280014213
+      ],
+      "rebuilt": [
+        182.2121728001863
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 4.416733645484783e-11,
+      "sampled_hausdorff": 3.0216418307888205e-09
+    },
+    {
+      "group": "focus",
+      "source_body": 2,
+      "axis": "Y",
+      "level": 0.83,
+      "original": [
+        182.98087074210773
+      ],
+      "rebuilt": [
+        182.98087074205134
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 5.638867150992155e-11,
+      "sampled_hausdorff": 3.6844964437616184e-09
+    },
+    {
+      "group": "focus",
+      "source_body": 2,
+      "axis": "Y",
+      "level": 17.75,
+      "original": [
+        90.37384012299874,
+        90.37384012299876
+      ],
+      "rebuilt": [
+        90.373840122976,
+        90.37384012297608
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 2.2737367544323206e-11,
+      "sampled_hausdorff": 6.314225308889026e-09
+    },
+    {
+      "group": "focus",
+      "source_body": 2,
+      "axis": "Z",
+      "level": -65,
+      "original": [
+        28.27433388230827,
+        28.274333882308277,
+        382.9389574052975
+      ],
+      "rebuilt": [
+        28.274333882308127,
+        28.274333882308127,
+        382.9389574052989
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 1.3642420526593924e-12,
+      "sampled_hausdorff": 9.992096554589938e-05
+    },
+    {
+      "group": "holdout",
+      "source_body": 2,
+      "axis": "Z",
+      "level": -63.723,
+      "original": [
+        28.27433388230827,
+        28.274333882308277,
+        382.43214008332995
+      ],
+      "rebuilt": [
+        28.274333882308127,
+        28.274333882308127,
+        382.43214008333143
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 1.4779288903810084e-12,
+      "sampled_hausdorff": 9.992096554589938e-05
+    },
+    {
+      "group": "holdout",
+      "source_body": 2,
+      "axis": "Y",
+      "level": -11.827,
+      "original": [
+        171.5559898501649
+      ],
+      "rebuilt": [
+        171.5559898501681
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 3.183231456205249e-12,
+      "sampled_hausdorff": 4.0932487602263046e-09
+    },
+    {
+      "group": "holdout",
+      "source_body": 2,
+      "axis": "Y",
+      "level": 6.741,
+      "original": [
+        179.449543528384
+      ],
+      "rebuilt": [
+        179.44954352838863
+      ],
+      "source_diagnostic": null,
+      "rebuilt_diagnostic": null,
+      "chord": 0.0001,
+      "max_area_delta": 4.632738637155853e-12,
+      "sampled_hausdorff": 3.893628801315692e-09
+    }
+  ]
+}

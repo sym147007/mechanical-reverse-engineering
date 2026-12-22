@@ -1,12 +1,16 @@
 # OpenArm 2.0 · 从原型到原生零件
 
-本目录收录 2026 年 12 月 22 日按 02 工程师式建模规范重建的三个案例。每个目录的说明记录了输入、竞争解释、约束、特征、工序、试验与遗留问题。[02 基准案例](../../references/example-02.md) · [完整工作流](../../README.md#完整工作流程与验收要求) · [预先登记的复核规则](plan.md) · [剖位与试验值](plan.json)
+本目录收录 2026 年 12 月 22 日按 02 工程师式建模规范重建的 01、06、07 和 20、21 两套端盖。每个目录的说明记录了输入、竞争解释、约束、特征、工序、试验与遗留问题。[02 基准案例](../../references/example-02.md) · [完整工作流](../../README.md#完整工作流程与验收要求) · [预先登记的复核规则](plan.md) · [剖位与试验值](plan.json)
 
 |零件|打开原生文件|核对重开导出|原生审查|编辑与恢复|
 |---|---|---|---|---|
+|[20 端盖 B1、B2](20-caps/README.md)|[SLDPRT](20-caps/OpenArm-20-caps.SLDPRT)|[STEP](20-caps/reopened.step)|[10 张草图](20-caps/audit.json)|[12 组改参](20-caps/edits.json) · [恢复 STEP](20-caps/restored.step)|
+|[21 镜向端盖 B1、B2](21-caps/README.md)|[SLDPRT](21-caps/OpenArm-21-caps.SLDPRT)|[STEP](21-caps/reopened.step)|[10 张草图](21-caps/audit.json)|[12 组改参](21-caps/edits.json) · [恢复 STEP](21-caps/restored.step)|
 |[01 标准胸甲](01/README.md)|[SLDPRT](01/OpenArm-01.SLDPRT)|[STEP](01/reopened.step)|[22 张草图](01/audit.json)|[12 组改参](01/edits.json) · [恢复 STEP](01/restored.step)|
 |[06 腕部偏置法兰](06/README.md)|[SLDPRT](06/OpenArm-06.SLDPRT)|[STEP](06/reopened.step)|[9 张草图](06/audit.json)|[12 组改参](06/edits.json) · [恢复 STEP](06/restored.step)|
 |[07 腕部驱动摇臂](07/README.md)|[SLDPRT](07/OpenArm-07.SLDPRT)|[STEP](07/reopened.step)|[8 张草图](07/audit.json)|[12 组改参](07/edits.json) · [恢复 STEP](07/restored.step)|
+
+20、21 使用独立的[复现步骤、工艺与验收记录](caps.md)和[试验输入](caps-plan.json)。下文的首批三件指 01、06、07。提取总装时也会生成 `20-caps`、`21-caps` 两个子集，各自只有两个实体。
 
 ## 复查旧件和源文件
 
@@ -29,7 +33,7 @@ $out = Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'OpenArm-review-0
 python -B -X utf8 extract.py 'D:\CAD\OpenArm_2.0.STEP' "$out\source"
 ```
 
-`build.py` 使用已随包提供的输入和本次推导。若只复算发布件，直接执行第 4 步，先将 `01`、`06`、`07` 目录复制到 `$out`。对新版上游文件应重新确认零件定义、面号、孔轴和几何计划。三个案例脚本体现已经作出的工程判断，新形状需要重新推导。
+`build.py` 使用已随包提供的输入和本次推导。若只复算发布件，直接执行第 4 步，先将 `01`、`06`、`07` 目录复制到 `$out`。对新版上游文件应重新确认零件定义、面号、孔轴和几何计划。这些案例脚本体现已经作出的工程判断，新形状需要重新推导。
 
 ### 2. 从空白文档生成
 

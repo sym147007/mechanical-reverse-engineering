@@ -11,16 +11,16 @@
       "sha256": "253ad3f89603e728abfa60c36fbcaf8225cf55c1eab12725f19fb3d74d647f3a"
     },
     "NOTICE.md": {
-      "bytes": 3154,
-      "sha256": "278719e1ae41b26d69ebb7c5a4401fd53116d1a602da45cce1857f7cf8030c96"
+      "bytes": 3613,
+      "sha256": "7bdc7b7bbea973dc8b7e8e809e4c2f8c7022a2c005f971c79556f9a36acbf905"
     },
     "README.md": {
-      "bytes": 35899,
-      "sha256": "6aa6b83e384b6cb32c1271d9d5e3f58c6f084f146b3eb22ab5f2f54d0c4db940"
+      "bytes": 37865,
+      "sha256": "f7c2042346c0431bfc1854bb37e7035221309e9a7f8d1c7a743e7ba4f23605e0"
     },
     "SKILL.md": {
-      "bytes": 6583,
-      "sha256": "76b88092404ef2ca2094c55085e8c8668a55465474d8a60b71be8d86854261fa"
+      "bytes": 6810,
+      "sha256": "bbcb367832acc5fcc004533feb688fe19c9335c775ef7e335d1915c951d42600"
     },
     "agents/openai.yaml": {
       "bytes": 379,
@@ -346,33 +346,201 @@
       "bytes": 1059,
       "sha256": "061b00d27c88961a39b9075e14227eaeedd18c1bcb53379953a66cde77cfeb7e"
     },
+    "assets/openarm/20-caps/OpenArm-20-caps.SLDPRT": {
+      "bytes": 335239,
+      "sha256": "0e6461f1ab713f8d1960858d945d5baa31f4f866a9ecb98432e6508f882133c8"
+    },
+    "assets/openarm/20-caps/README.md": {
+      "bytes": 1849,
+      "sha256": "3273c29556d61110886376be99b81e0f025d4ca9223d82915e3fc7cb5d0069f1"
+    },
+    "assets/openarm/20-caps/access.json": {
+      "bytes": 18229,
+      "sha256": "0bc406a28e2a0b96089c4b956ea8c21fce81bc1e05bf081b7c66e2b09d56058e"
+    },
+    "assets/openarm/20-caps/audit.json": {
+      "bytes": 19744,
+      "sha256": "83f263a0d48a2363c88a54e94469f67f2878c431bd356066eecc7c8dd8d4d41c"
+    },
+    "assets/openarm/20-caps/edits.json": {
+      "bytes": 47480,
+      "sha256": "ab69ed2fe0e29b18ed77bae34679dde95f73291d6311277c4b17772d54c568ed"
+    },
+    "assets/openarm/20-caps/equations.json": {
+      "bytes": 2634,
+      "sha256": "236efb80cfa5b2deda7da6bc62ad5f28ba90fa8e9fe8de33f3fb2eb0cacb4b8a"
+    },
+    "assets/openarm/20-caps/reopened-difference.json": {
+      "bytes": 916,
+      "sha256": "ecba988cb1439f205e4130012da68a91b096faa6188acc2333497c7f3649f238"
+    },
+    "assets/openarm/20-caps/reopened-sections.json": {
+      "bytes": 11678,
+      "sha256": "c6c987a7426462a5b6b2b3452faa432f87f88994edb2b51243be98d5e95e057a"
+    },
+    "assets/openarm/20-caps/reopened.step": {
+      "bytes": 251347,
+      "sha256": "9241d935c13b75066460773e27418c4dcaeac5b228e70d27a3215904f381ab65"
+    },
+    "assets/openarm/20-caps/restored-audit.json": {
+      "bytes": 21778,
+      "sha256": "5b2d5ca4ee94d8962740fc7e693a2b445cb03ea6aad23fc975c186d5f792db44"
+    },
+    "assets/openarm/20-caps/restored-difference.json": {
+      "bytes": 915,
+      "sha256": "f4d50e59ee82a87b34cf114eec73aa7d6be7a7ed034534167a78aa0022610461"
+    },
+    "assets/openarm/20-caps/restored-sections.json": {
+      "bytes": 11687,
+      "sha256": "c120eb6b604df73bab73dfb6298cc8896d1f9e77c361593bcc2c6ae58862a5b8"
+    },
+    "assets/openarm/20-caps/restored.step": {
+      "bytes": 251358,
+      "sha256": "95570dec2d3ee0f40e9958ff55376d756eb26d9fed25898863859e607e5b9963"
+    },
+    "assets/openarm/20-caps/solidworks-back.png": {
+      "bytes": 461526,
+      "sha256": "489486823b3e8c5100eb09a20f44ef52bcbce4171a5c7f317f12ac0b11a96757"
+    },
+    "assets/openarm/20-caps/solidworks-front.png": {
+      "bytes": 401195,
+      "sha256": "c21d38c8b478e9383265f6f9f7a1255242de30b5eca0fe55c3749d6eb789670b"
+    },
+    "assets/openarm/20-caps/solidworks-outer.png": {
+      "bytes": 393267,
+      "sha256": "88de5405c5eb55edd8936da7c230a7509d20e098299036b42d325fb3df0b4115"
+    },
+    "assets/openarm/20-caps/solidworks-web.png": {
+      "bytes": 335100,
+      "sha256": "13859c0d27991fb152e3357e2906d96e0b7398ade65d9ee181a15a049d73fe58"
+    },
+    "assets/openarm/20-caps/solidworks.png": {
+      "bytes": 476326,
+      "sha256": "59ef2da30e02027324a7cc0cb08d0817ae0e87d2620248568dbfb3f78ae6a1b8"
+    },
+    "assets/openarm/20-caps/source.brep": {
+      "bytes": 146856,
+      "sha256": "14b097ac50ac85036c22bc513abf9445d6bb2401993b513b6f3a738ef5e8c1af"
+    },
+    "assets/openarm/20-caps/source.json": {
+      "bytes": 292370,
+      "sha256": "785796469c136e522ba679b08a900a1eb9ea135174fbdd28756c58e7c4c414e0"
+    },
+    "assets/openarm/21-caps/OpenArm-21-caps.SLDPRT": {
+      "bytes": 378348,
+      "sha256": "2b6a2dda0ccbc84ffdc91266436fda3ad03f2104e00390789e6949df0e9edfd1"
+    },
+    "assets/openarm/21-caps/README.md": {
+      "bytes": 1788,
+      "sha256": "beaacc8fec09bfded18d82fea7247de96bd6768d1dd059f70683ec42bf17421f"
+    },
+    "assets/openarm/21-caps/access.json": {
+      "bytes": 18235,
+      "sha256": "e082978a2778c1a0d8c32b0ae002fb7327ce076367a021b7040917f167e694f1"
+    },
+    "assets/openarm/21-caps/audit.json": {
+      "bytes": 20130,
+      "sha256": "0e619e8830542fa1bf776da905002d9ca6ae2dac477db8f26e21ab2e1887b450"
+    },
+    "assets/openarm/21-caps/edits.json": {
+      "bytes": 48163,
+      "sha256": "d83e988e5d3ae0559520568d0892f427d9aae8097297c39ca5dd1f778e639fd9"
+    },
+    "assets/openarm/21-caps/equations.json": {
+      "bytes": 2634,
+      "sha256": "236efb80cfa5b2deda7da6bc62ad5f28ba90fa8e9fe8de33f3fb2eb0cacb4b8a"
+    },
+    "assets/openarm/21-caps/reopened-difference.json": {
+      "bytes": 910,
+      "sha256": "f20ab20ac3ff02e10839d6a1fccc9abc511acb932db6c2ca42bd8efd75e5dd3a"
+    },
+    "assets/openarm/21-caps/reopened-sections.json": {
+      "bytes": 11685,
+      "sha256": "894ac8dbef1c419b98fef730c96a728aa3cab41bd3ece581aa65c90cc3477069"
+    },
+    "assets/openarm/21-caps/reopened.step": {
+      "bytes": 251382,
+      "sha256": "3f077c8d4a5a0aec991614401d9eba67f33b8c9cc7351df0d03aa724628106f8"
+    },
+    "assets/openarm/21-caps/restored-audit.json": {
+      "bytes": 22219,
+      "sha256": "6eeb6ce9f0a49f88e3baaeecfb2b8fd84cff0ed9dca669b9de4448b1181adf8c"
+    },
+    "assets/openarm/21-caps/restored-difference.json": {
+      "bytes": 912,
+      "sha256": "f20b32b43f071aa6a3b6e63845eadb4ccb6c3e1a0b0c7cf443463f916800ca83"
+    },
+    "assets/openarm/21-caps/restored-sections.json": {
+      "bytes": 11681,
+      "sha256": "a2e31bfad28755684a7d0583a9a6e3744c9f28ffd3736d801698129625294222"
+    },
+    "assets/openarm/21-caps/restored.step": {
+      "bytes": 251443,
+      "sha256": "97f91d1129f613c696d9b592618453110e5581c9eb56acff5306e9bfcca7c44e"
+    },
+    "assets/openarm/21-caps/solidworks-back.png": {
+      "bytes": 473502,
+      "sha256": "609c085526c517f5eb3ad3e88670bd22f3e1101821a27d5faffb7c50419b11b0"
+    },
+    "assets/openarm/21-caps/solidworks-front.png": {
+      "bytes": 409019,
+      "sha256": "e839af402985b88f77bf686b07d9d1c96aea74fa80d0c9ec840f9a627a627a9f"
+    },
+    "assets/openarm/21-caps/solidworks.png": {
+      "bytes": 474955,
+      "sha256": "79b17b5de7549868d239cdcd1b847863d18ae4392236b0014f5dfa67914807b4"
+    },
+    "assets/openarm/21-caps/source.brep": {
+      "bytes": 154446,
+      "sha256": "c844eb321147623900ee67939c36e4f4e182238a798a47a61ee942dbfb62fde2"
+    },
+    "assets/openarm/21-caps/source.json": {
+      "bytes": 292664,
+      "sha256": "0fa76e87a6d03154187063eb019312bcb40ff28348ddf741fbbaaee8244fc78f"
+    },
     "assets/openarm/README.md": {
-      "bytes": 7475,
-      "sha256": "2ad7b3129ec70d1cfad50b644b914951c2c0ec4f1f7a5b9b414d1029563ae87b"
+      "bytes": 8191,
+      "sha256": "54520a1bfdf09923cf99307d14d4d0f5e2a097b80b8f0ec8e6db1d326a8386e5"
     },
     "assets/openarm/boundary.py": {
       "bytes": 2714,
       "sha256": "aaddf869bb7d5d8dbe2bfada4b97e4ba2b4001004119feebd1d4fca4f5daf4f7"
     },
     "assets/openarm/build.py": {
-      "bytes": 2568,
-      "sha256": "23ec212ed3f8e8e0827ca205a17554704b2d496ee120620d8e3fb02af313ec19"
+      "bytes": 2929,
+      "sha256": "14da5f183e51492299a44d0337fb7c35028a4c5628fbb4ffccaec207caf8ab95"
+    },
+    "assets/openarm/caps-plan.json": {
+      "bytes": 2277,
+      "sha256": "8594331593b83cb489f2501781d68cc14b4726cbb96cdc53deb61fbfc9362936"
+    },
+    "assets/openarm/caps.md": {
+      "bytes": 7891,
+      "sha256": "bf615d0cd58c163397b78b7f8b54ab98c55f79cb7816bd276338f70f06341606"
+    },
+    "assets/openarm/caps.py": {
+      "bytes": 37308,
+      "sha256": "3dda468932cc754b7fc7f34aa7bc6b7a8f7738d0846de0ecdabecf946829cec0"
+    },
+    "assets/openarm/caps_access.py": {
+      "bytes": 2661,
+      "sha256": "5b6f8208887a17d0b7ff713f94c37d90a254d7352b26364f9a3fd74151a7e03f"
     },
     "assets/openarm/compare.py": {
-      "bytes": 13002,
-      "sha256": "fb70c78a172afc6f7774bfe847b8cf9a490d8a58c6ca33c6fc0441fa5b7f69a3"
+      "bytes": 14727,
+      "sha256": "fc621f74a191bf45c14916ec809121ab45c49d3e8b6843cca25c7576fd5f1880"
     },
     "assets/openarm/cover.py": {
       "bytes": 40242,
       "sha256": "d36d62a50460410cc7f90d27f58a3bae4e76d545f6889846ac407c1ae8e9ee66"
     },
     "assets/openarm/edits.py": {
-      "bytes": 7224,
-      "sha256": "a41397fa75195468471a0362c3673d487d162e301bcf8e513d7e20bd66624ba8"
+      "bytes": 7866,
+      "sha256": "474a60f3084b1c9eee537e29816987f964abf951c10daeb097e9b9b7dd65e0c2"
     },
     "assets/openarm/extract.py": {
-      "bytes": 7095,
-      "sha256": "a3f4619f869649ee1a4860ffb01535bb5fcf8d4201c54933baddcc9169891ce4"
+      "bytes": 7793,
+      "sha256": "e61fbfb35dd085c6176d4030728a8e1a0891d6a8a7dc2d9842ffcfedabdd3a9e"
     },
     "assets/openarm/flange.py": {
       "bytes": 10772,

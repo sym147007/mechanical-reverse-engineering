@@ -112,13 +112,12 @@ def difference(a, b):
 
 
 def compare(index, candidate, output):
-    ref = load_brep(BASE / index / "source.brep")
+    source = BASE / index / "source.brep"
+    ref = load_brep(source)
     test = load_step(candidate)
     original = list(children(ref, TopAbs_SOLID))
     new = list(children(test, TopAbs_SOLID))
-    result = dict(
-        source=sha(BASE / index / "source.brep"), candidate=sha(candidate), bodies=[], status="待复核"
-    )
+    result = dict(source=sha(source), candidate=sha(candidate), bodies=[], status="待复核")
     if len(original) != len(new) or not original:
         result["status"] = "实体数不一致"
         dump(output, result)
@@ -256,8 +255,39 @@ def shoulder_section(body, z, lines):
     )
 
 
-def intersect(body, origin, normal, chord):
+def cap_section(body, plane, chord):
+    """At the lower boss use a bounded planar common. Check both connected lands."""
+    from OCP.BRepAlgoAPI import BRepAlgoAPI_Common
+    from OCP.TopAbs import TopAbs_WIRE
+
+    assert max(map(abs, bounds(body))) < 90
+    patch = BRepBuilderAPI_MakeFace(plane, -100.0, 100.0, -100.0, 100.0).Face()
+    op = BRepAlgoAPI_Common(body, patch)
+    assert op.IsDone() and BRepCheck_Analyzer(op.Shape()).IsValid()
+    lands = list(children(op.Shape(), TopAbs_FACE))
+    assert len(lands) == 2
+    areas = []
+    paths = []
+    for face in lands:
+        wires = list(children(face, TopAbs_WIRE))
+        assert len(wires) == 1 and BRep_Tool.IsClosed_s(wires[0])
+        areas.append(abs(props(face, 2)[0]))
+        for edge in children(face, TopAbs_EDGE):
+            curve = BRepAdaptor_Curve(TopoDS.Edge_s(edge))
+            sample = GCPnts_QuasiUniformDeflection(curve, chord)
+            assert sample.IsDone() and sample.NbPoints() >= 2
+            paths.append([sample.Value(i).Coord()[::2] for i in range(1, sample.NbPoints() + 1)])
+    return (
+        sorted(areas),
+        MultiLineString(paths),
+        dict(method="bounded planar common", axes="XZ", lands=len(lands)),
+    )
+
+
+def intersect(body, origin, normal, chord, cap_boss=False):
     plane = gp_Pln(gp_Pnt(*origin), gp_Dir(*normal))
+    if cap_boss:
+        return cap_section(body, plane, chord)
     operation = BRepAlgoAPI_Section(body, plane, False)
     operation.Approximation(True)
     operation.Build()
@@ -288,12 +318,13 @@ def intersect(body, origin, normal, chord):
 
 
 def verify(number, directory, stem):
-    plan = read(BASE / "plan.json")[number]
+    plan_file = BASE / ("caps-plan.json" if number.endswith("-caps") else "plan.json")
+    plan = read(plan_file)[number]
     path = directory / (stem + ".step")
     comparison = directory / (stem + "-difference.json")
     compare(number, path, comparison)
     results = read(comparison)
-    assert results["bodies"] and all("issue" not in pair for pair in results["bodies"]), results
+    assert results["bodies"], results
     sources = list(children(load_brep(BASE / number / "source.brep"), TopAbs_SOLID))
     rebuilt = list(children(load_step(path), TopAbs_SOLID))
     rows = []
@@ -307,8 +338,14 @@ def verify(number, directory, stem):
                     row = dict(group=group, source_body=pair["reference"], axis=axis, level=h)
                     try:
                         chord = 1e-5 if h == 19 else 1e-4
-                        p, l, prev = intersect(a, origin, normal, chord)
-                        q, r, now = intersect(b, origin, normal, chord)
+                        cap_boss = (
+                            number.endswith("-caps")
+                            and pair["reference"] == 2
+                            and axis == "Y"
+                            and h == -17.75
+                        )
+                        p, l, prev = intersect(a, origin, normal, chord, cap_boss)
+                        q, r, now = intersect(b, origin, normal, chord, cap_boss)
                         if not p and not q and l.is_empty and r.is_empty:
                             continue
                         row.update(
@@ -329,9 +366,11 @@ def verify(number, directory, stem):
                     rows.append(row)
     dump(
         directory / (stem + "-sections.json"),
-        dict(source=results["source"], step=sha(path), plan=sha(BASE / "plan.json"), rows=rows),
+        dict(source=results["source"], step=sha(path), plan=sha(plan_file), rows=rows),
     )
     print(number, stem, len(rows), "flags", sum("issue" in row for row in rows), flush=True)
+    if any("issue" in pair for pair in results["bodies"]):
+        raise SystemExit("Body review required. See the difference and section reports.")
     if not rows or any("issue" in row for row in rows):
         raise SystemExit("Section review required. See the issues in the section report.")
 
