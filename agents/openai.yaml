@@ -1,0 +1,4 @@
+interface:
+  display_name: "机械零件工程逆向"
+  short_description: "以原生参数化建模、设计意图和传统量产工艺证据完成机械零件逆向"
+  default_prompt: "请使用 $mechanical-reverse-engineering 对这件零件反推功能、尺寸和制造工艺，先规划再建模，按重点与留出剖面、独立改值和恢复重开完成审查。"

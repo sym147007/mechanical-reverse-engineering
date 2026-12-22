@@ -1,0 +1,1134 @@
+{
+  "model": "8af9afad7660e6d1932f774507e5d9976ee7b5156b2eac6fc5d227a211a02fe4",
+  "step": "c1b6152f90478de2e8c4d452a8b2d48530383517d9d997d1c900d79b9ed16092",
+  "source": "f57959ea23f2a8cac3f4badd50cbda9c137a3dc8e5391633cfa1373c11bc2709",
+  "sections": [
+    {
+      "body": 1,
+      "axis": "Y",
+      "level": 608.741449437,
+      "source": {
+        "area": 763.2151582149435,
+        "length": 521.2304411398843,
+        "regions": 3,
+        "loops": 3
+      },
+      "candidate": {
+        "area": 763.2151582365482,
+        "length": 521.2304399380617,
+        "regions": 3,
+        "loops": 3
+      },
+      "delta": {
+        "area": 2.1604705580102745e-08,
+        "length": -1.2018225561405416e-06,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 1,
+      "axis": "Y",
+      "level": 623.9970122593,
+      "source": {
+        "area": 590.0176386746496,
+        "length": 589.0380559204349,
+        "regions": 3,
+        "loops": 3
+      },
+      "candidate": {
+        "area": 590.0176386766403,
+        "length": 589.038055921081,
+        "regions": 3,
+        "loops": 3
+      },
+      "delta": {
+        "area": 1.9907702153432183e-09,
+        "length": 6.460822987719439e-10,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 1,
+      "axis": "Y",
+      "level": 759.1813437208,
+      "source": {
+        "area": 501.3041339267512,
+        "length": 430.96161884430785,
+        "regions": 3,
+        "loops": 3
+      },
+      "candidate": {
+        "area": 501.3040233880352,
+        "length": 430.9616126892713,
+        "regions": 3,
+        "loops": 3
+      },
+      "delta": {
+        "area": -0.00011053871600097409,
+        "length": -6.1550365444418276e-06,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 1,
+      "axis": "Y",
+      "level": 628.5,
+      "source": {
+        "area": 1075.9911735493351,
+        "length": 591.5369390875275,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 1075.9911737881637,
+        "length": 591.5369394066746,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": 2.3882853383838665e-07,
+        "length": 3.1914714782033116e-07,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 1,
+      "axis": "Y",
+      "level": 645.1,
+      "source": {
+        "area": 515.7283447394041,
+        "length": 503.721718691034,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 515.7283460630449,
+        "length": 503.72351457610665,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": 1.3236408449301962e-06,
+        "length": 0.0017958850726245146,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 1,
+      "axis": "Y",
+      "level": 689,
+      "source": {
+        "area": 331.2831043989528,
+        "length": 332.80428912356814,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 331.2831052287283,
+        "length": 332.804289954354,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": 8.29775501642871e-07,
+        "length": 8.30785836569703e-07,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 1,
+      "axis": "Y",
+      "level": 734.1,
+      "source": {
+        "area": 469.625956974664,
+        "length": 448.2732294055703,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 469.62595766296096,
+        "length": 448.27479277861875,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": 6.882969501020852e-07,
+        "length": 0.001563373048441008,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 1,
+      "axis": "Y",
+      "level": 739.5,
+      "source": {
+        "area": 4165.12160730593,
+        "length": 392.24243723279,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 4165.121607229219,
+        "length": 392.24243723374514,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": -7.671133062103763e-08,
+        "length": 9.55139967118157e-10,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 1,
+      "axis": "Y",
+      "level": 742,
+      "source": {
+        "area": 529.0920042122323,
+        "length": 507.50778484646946,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 529.0920041942675,
+        "length": 507.50778484570566,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": -1.7964794096769765e-08,
+        "length": -7.638050192326773e-10,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 1,
+      "axis": "Y",
+      "level": 757,
+      "source": {
+        "area": 902.7406010277144,
+        "length": 663.3637394664258,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 902.7396600712805,
+        "length": 663.3637477069368,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": -0.0009409564339648568,
+        "length": 8.24051096515177e-06,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 1,
+      "axis": "X",
+      "level": 0,
+      "source": {
+        "area": 1827.2911957919014,
+        "length": 505.0811268368427,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 1827.2911959896453,
+        "length": 505.08112683564696,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": 1.9774392967519816e-07,
+        "length": -1.1957581591559574e-09,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 1,
+      "axis": "X",
+      "level": 1.01,
+      "source": {
+        "area": 557.7421546573163,
+        "length": 561.5353988193867,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 557.7421546569095,
+        "length": 561.5353988181942,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": -4.0677150536794215e-10,
+        "length": -1.1925749276997522e-09,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 1,
+      "axis": "X",
+      "level": 42.2,
+      "source": {
+        "area": 567.583377695247,
+        "length": 574.7731147190442,
+        "regions": 2,
+        "loops": 2
+      },
+      "candidate": {
+        "area": 567.5841371591357,
+        "length": 574.7731294277347,
+        "regions": 2,
+        "loops": 2
+      },
+      "delta": {
+        "area": 0.0007594638886985194,
+        "length": 1.4708690514453338e-05,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 1,
+      "axis": "X",
+      "level": 62.8,
+      "source": {
+        "area": 544.6030706077873,
+        "length": 351.6297485414938,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 544.6019790456337,
+        "length": 351.6294918100591,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": -0.0010915621536469189,
+        "length": -0.00025673143471749427,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 1,
+      "axis": "Z",
+      "level": -30.01,
+      "source": {
+        "area": 802.4994543729488,
+        "length": 616.9716376437699,
+        "regions": 3,
+        "loops": 9
+      },
+      "candidate": {
+        "area": 802.4994542693557,
+        "length": 616.9716374313814,
+        "regions": 3,
+        "loops": 9
+      },
+      "delta": {
+        "area": -1.0359303814766463e-07,
+        "length": -2.1238849967630813e-07,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 1,
+      "axis": "Z",
+      "level": -31.99,
+      "source": {
+        "area": 802.8287666148485,
+        "length": 617.3009322188169,
+        "regions": 3,
+        "loops": 9
+      },
+      "candidate": {
+        "area": 802.829072006912,
+        "length": 617.3011797891054,
+        "regions": 3,
+        "loops": 9
+      },
+      "delta": {
+        "area": 0.0003053920635238683,
+        "length": 0.0002475702884794373,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 1,
+      "axis": "Z",
+      "level": -32.01,
+      "source": {
+        "area": 608.5793475090842,
+        "length": 588.5685795027599,
+        "regions": 3,
+        "loops": 3
+      },
+      "candidate": {
+        "area": 608.5796605621995,
+        "length": 588.5688345031419,
+        "regions": 3,
+        "loops": 3
+      },
+      "delta": {
+        "area": 0.00031305311529195023,
+        "length": 0.00025500038202608266,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 1,
+      "axis": "Z",
+      "level": -61,
+      "source": {
+        "area": 1116.6220248777356,
+        "length": 1084.6067202542963,
+        "regions": 2,
+        "loops": 4
+      },
+      "candidate": {
+        "area": 1116.6200265787847,
+        "length": 1084.6047746647928,
+        "regions": 2,
+        "loops": 4
+      },
+      "delta": {
+        "area": -0.0019982989508662286,
+        "length": -0.0019455895035207504,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Y",
+      "level": 608.741449437,
+      "source": {
+        "area": 718.172892585523,
+        "length": 283.05050295242944,
+        "regions": 2,
+        "loops": 2
+      },
+      "candidate": {
+        "area": 718.1790116971545,
+        "length": 283.0503395433614,
+        "regions": 2,
+        "loops": 2
+      },
+      "delta": {
+        "area": 0.0061191116315058025,
+        "length": -0.00016340906802270183,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Y",
+      "level": 623.9970122593,
+      "source": {
+        "area": 692.339775341887,
+        "length": 345.14268879963697,
+        "regions": 2,
+        "loops": 2
+      },
+      "candidate": {
+        "area": 692.3397751730286,
+        "length": 345.1426887998394,
+        "regions": 2,
+        "loops": 2
+      },
+      "delta": {
+        "area": -1.6885849163372768e-07,
+        "length": 2.0241941456333734e-10,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Y",
+      "level": 759.1813437208,
+      "source": {
+        "area": 535.6452214476495,
+        "length": 229.19677559224826,
+        "regions": 2,
+        "loops": 2
+      },
+      "candidate": {
+        "area": 535.6441894311961,
+        "length": 229.19681426742466,
+        "regions": 2,
+        "loops": 2
+      },
+      "delta": {
+        "area": -0.0010320164534505238,
+        "length": 3.8675176398328404e-05,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Y",
+      "level": 628.5,
+      "source": {
+        "area": 344.9499519556464,
+        "length": 312.2889611248429,
+        "regions": 2,
+        "loops": 2
+      },
+      "candidate": {
+        "area": 344.9481332109117,
+        "length": 312.28874065477385,
+        "regions": 2,
+        "loops": 2
+      },
+      "delta": {
+        "area": -0.0018187447346917907,
+        "length": -0.00022047006905268063,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Y",
+      "level": 645.1,
+      "source": {
+        "area": 423.00462720865227,
+        "length": 414.25139301625256,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 423.0046270923602,
+        "length": 414.25361048550053,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": -1.1629208529484458e-07,
+        "length": 0.002217469247966619,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Y",
+      "level": 689,
+      "source": {
+        "area": 306.5938678064014,
+        "length": 308.8042829677507,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 306.59386691671494,
+        "length": 308.80428861914424,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": -8.896864756025025e-07,
+        "length": 5.651393564676255e-06,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Y",
+      "level": 734.1,
+      "source": {
+        "area": 323.5456385750444,
+        "length": 345.9578908480041,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 323.54563869637093,
+        "length": 345.9582918938818,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": 1.2132653637308977e-07,
+        "length": 0.0004010458776519954,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Y",
+      "level": 739.5,
+      "source": {
+        "area": 1944.3395054415914,
+        "length": 377.24243723306404,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 1944.3395055242167,
+        "length": 377.24243723341624,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": 8.26253199193161e-08,
+        "length": 3.5220182326156646e-10,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Y",
+      "level": 742,
+      "source": {
+        "area": 404.70723049945275,
+        "length": 384.5077848461132,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 404.707230604791,
+        "length": 384.5077848453537,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": 1.0533824479352916e-07,
+        "length": -7.595417628181167e-10,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Y",
+      "level": 757,
+      "source": {
+        "area": 770.1204205075991,
+        "length": 317.84304269226175,
+        "regions": 3,
+        "loops": 3
+      },
+      "candidate": {
+        "area": 770.1218471711477,
+        "length": 317.84297393032296,
+        "regions": 3,
+        "loops": 3
+      },
+      "delta": {
+        "area": 0.0014266635486137602,
+        "length": -6.876193879179482e-05,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Y",
+      "level": 713,
+      "source": {
+        "area": 295.5987894013137,
+        "length": 286.9474693582905,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 295.59878925379735,
+        "length": 286.9464292777808,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": -1.47516345805343e-07,
+        "length": -0.0010400805097106058,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Y",
+      "level": 728.5,
+      "source": {
+        "area": 291.1640908769918,
+        "length": 311.8222546534021,
+        "regions": 1,
+        "loops": 2
+      },
+      "candidate": {
+        "area": 291.1640908273807,
+        "length": 311.82101718000104,
+        "regions": 1,
+        "loops": 2
+      },
+      "delta": {
+        "area": -4.961111699230969e-08,
+        "length": -0.001237473401090483,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Y",
+      "level": 733.5,
+      "source": {
+        "area": 313.65700738769334,
+        "length": 331.0923866042288,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 313.657007450656,
+        "length": 331.0937818662304,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": 6.296266974459286e-08,
+        "length": 0.0013952620016084438,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Y",
+      "level": 748.1,
+      "source": {
+        "area": 372.3412598292434,
+        "length": 362.7564858959405,
+        "regions": 3,
+        "loops": 3
+      },
+      "candidate": {
+        "area": 372.3412598773835,
+        "length": 362.75648589600394,
+        "regions": 3,
+        "loops": 3
+      },
+      "delta": {
+        "area": 4.814006615561084e-08,
+        "length": 6.343725544866174e-11,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Y",
+      "level": 750.1,
+      "source": {
+        "area": 352.88516591042804,
+        "length": 344.70901478953766,
+        "regions": 3,
+        "loops": 3
+      },
+      "candidate": {
+        "area": 352.8851659470475,
+        "length": 344.7090147899001,
+        "regions": 3,
+        "loops": 3
+      },
+      "delta": {
+        "area": 3.6619439924834296e-08,
+        "length": 3.624336386565119e-10,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Y",
+      "level": 756.1,
+      "source": {
+        "area": 533.579031775737,
+        "length": 453.1502302935288,
+        "regions": 3,
+        "loops": 3
+      },
+      "candidate": {
+        "area": 533.5827752230578,
+        "length": 453.150106135422,
+        "regions": 3,
+        "loops": 3
+      },
+      "delta": {
+        "area": 0.0037434473207440533,
+        "length": -0.0001241581068143205,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Y",
+      "level": 758.1,
+      "source": {
+        "area": 604.2930024151909,
+        "length": 236.36535312857856,
+        "regions": 2,
+        "loops": 2
+      },
+      "candidate": {
+        "area": 604.2889189270679,
+        "length": 236.36521114223885,
+        "regions": 2,
+        "loops": 2
+      },
+      "delta": {
+        "area": -0.004083488123001189,
+        "length": -0.00014198633971318486,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "X",
+      "level": 0,
+      "source": {
+        "area": 877.37308288798,
+        "length": 262.3180379597499,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 877.373083046951,
+        "length": 262.318037969832,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": 1.58971033670241e-07,
+        "length": 1.0082089829666074e-08,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "X",
+      "level": 1.01,
+      "source": {
+        "area": 253.00077853838877,
+        "length": 277.19557375729005,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 253.0007785409399,
+        "length": 277.1955737672731,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": 2.5511326384730637e-09,
+        "length": 9.983068594010547e-09,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "X",
+      "level": 42.2,
+      "source": {
+        "area": 483.78360648504645,
+        "length": 362.60864953896146,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 483.7836062437059,
+        "length": 362.6086495421453,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": -2.413405582046835e-07,
+        "length": 3.1838567338127177e-09,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "X",
+      "level": 62.8,
+      "source": {
+        "area": 343.3025628958121,
+        "length": 273.15226956093187,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 343.30264177255816,
+        "length": 273.15240459307165,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": 7.887674604489803e-05,
+        "length": 0.00013503213978083295,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "X",
+      "level": 24.9,
+      "source": {
+        "area": 258.9393577676252,
+        "length": 263.3430849222798,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 258.9393454015973,
+        "length": 263.3430830444329,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": -1.2366027931420831e-05,
+        "length": -1.8778468984237406e-06,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "X",
+      "level": 25.1,
+      "source": {
+        "area": 242.42963886263817,
+        "length": 246.49227685973023,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 242.42963872594908,
+        "length": 246.4922768626578,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": -1.366890955978306e-07,
+        "length": 2.9275781798787648e-09,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "X",
+      "level": 26.1,
+      "source": {
+        "area": 228.8663654874722,
+        "length": 232.92900348456243,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 228.86636537549106,
+        "length": 232.92900348752994,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": -1.1198113725185976e-07,
+        "length": 2.9675106816284824e-09,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "X",
+      "level": 29.9,
+      "source": {
+        "area": 231.42963886264056,
+        "length": 235.49227685973023,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 231.4296387506194,
+        "length": 235.49227686265738,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": -1.1202115501873777e-07,
+        "length": 2.9271518542373087e-09,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "X",
+      "level": 30.1,
+      "source": {
+        "area": 336.60330178621643,
+        "length": 340.4591839454107,
+        "regions": 1,
+        "loops": 1
+      },
+      "candidate": {
+        "area": 336.60330150700327,
+        "length": 340.45918394824434,
+        "regions": 1,
+        "loops": 1
+      },
+      "delta": {
+        "area": -2.7921316814172314e-07,
+        "length": 2.8336444302112795e-09,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Z",
+      "level": -29.99,
+      "source": {
+        "area": 535.2856248696321,
+        "length": 485.2160120298852,
+        "regions": 4,
+        "loops": 10
+      },
+      "candidate": {
+        "area": 535.2856247646617,
+        "length": 485.21601205630986,
+        "regions": 4,
+        "loops": 10
+      },
+      "delta": {
+        "area": -1.0497035418666201e-07,
+        "length": 2.64246864389861e-08,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Z",
+      "level": -22.01,
+      "source": {
+        "area": 540.6341050708289,
+        "length": 490.5641883293955,
+        "regions": 4,
+        "loops": 10
+      },
+      "candidate": {
+        "area": 540.6336740818108,
+        "length": 490.5637546872389,
+        "regions": 4,
+        "loops": 10
+      },
+      "delta": {
+        "area": -0.00043098901812754775,
+        "length": -0.00043364215662222705,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Z",
+      "level": -21.99,
+      "source": {
+        "area": 572.0286592016373,
+        "length": 441.9593406450031,
+        "regions": 4,
+        "loops": 4
+      },
+      "candidate": {
+        "area": 572.0282376646309,
+        "length": 441.95891634013464,
+        "regions": 4,
+        "loops": 4
+      },
+      "delta": {
+        "area": -0.0004215370064457602,
+        "length": -0.0004243048684884343,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Z",
+      "level": 2,
+      "source": {
+        "area": 834.0527426726927,
+        "length": 719.3128317283793,
+        "regions": 5,
+        "loops": 5
+      },
+      "candidate": {
+        "area": 834.0529945934494,
+        "length": 719.3088644502761,
+        "regions": 5,
+        "loops": 5
+      },
+      "delta": {
+        "area": 0.0002519207566820114,
+        "length": -0.003967278103118588,
+        "regions": 0,
+        "loops": 0
+      }
+    },
+    {
+      "body": 2,
+      "axis": "Z",
+      "level": 19,
+      "source": {
+        "area": 340.99443734334625,
+        "length": 200.69729634576984,
+        "regions": 3,
+        "loops": 3
+      },
+      "candidate": {
+        "area": 923.6286643074425,
+        "length": 586.4719569364732,
+        "regions": 4,
+        "loops": 4
+      },
+      "delta": {
+        "area": 582.6342269640962,
+        "length": 385.77466059070343,
+        "regions": 1,
+        "loops": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Preserve exact source, CAD, and measurement bytes across checkouts.
+* -text
+*.SLDPRT binary
+*.png binary

@@ -1,0 +1,708 @@
+{
+  "model": "8af9afad7660e6d1932f774507e5d9976ee7b5156b2eac6fc5d227a211a02fe4",
+  "audit": {
+    "features": [
+      {
+        "type": "FavoriteFolder",
+        "name": "收藏",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "HistoryFolder",
+        "name": "历史记录"
+      },
+      {
+        "type": "SelectionSetFolder",
+        "name": "选择集",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "SensorFolder",
+        "name": "传感器",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "DocsFolder",
+        "name": "设计活页夹",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "DetailCabinet",
+        "name": "注解",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "InkMarkupFolder",
+        "name": "标注",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "EnvFolder",
+        "name": "光源与相机",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "SolidBodyFolder",
+        "name": "实体",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "SurfaceBodyFolder",
+        "name": "曲面实体",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "CommentsFolder",
+        "name": "备注"
+      },
+      {
+        "type": "EqnFolder",
+        "name": "方程式",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "MaterialFolder",
+        "name": "材质 <未指定>",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "RefPlane",
+        "name": "前视基准面",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "RefPlane",
+        "name": "上视基准面",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "RefPlane",
+        "name": "右视基准面",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "OriginProfileFeature",
+        "name": "原点",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ConfigTableFolder",
+        "name": "Tables",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "纵剖公切轮廓",
+        "constraint": 3,
+        "segments": 14,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "Extrusion",
+        "name": "纵剖对称拉伸",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "腰线共切轮廓",
+        "constraint": 3,
+        "segments": 14,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "收腰反侧贯穿",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "Fillet",
+        "name": "外缘成形圆角",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "Shell",
+        "name": "等厚壳体",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "RefPlane",
+        "name": "接合面",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "隔板两侧内壁",
+        "constraint": 3,
+        "segments": 6,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "隔板双向至内壁",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "RefPlane",
+        "name": "隔板下表面",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "隔板矩形通口轮廓",
+        "constraint": 3,
+        "segments": 6,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "隔板净开口",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "前壁中心筋截面",
+        "constraint": 3,
+        "segments": 15,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "前壁中心筋",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "后壁中心筋截面",
+        "constraint": 3,
+        "segments": 16,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "后壁中心筋",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "RefPlane",
+        "name": "左肩加工面",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "左肩开口轮廓",
+        "constraint": 3,
+        "segments": 9,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "左肩槽与轴孔",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "RefPlane",
+        "name": "右肩加工面",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "右肩开口轮廓",
+        "constraint": 3,
+        "segments": 11,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "右肩槽与轴孔",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "RefPlane",
+        "name": "后底窗起始面",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "后窗圆角轮廓",
+        "constraint": 3,
+        "segments": 8,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "后壳底窗",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "前窗圆角轮廓",
+        "constraint": 3,
+        "segments": 8,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "前壳底窗",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "Split",
+        "name": "接合面分壳",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "后底角柱座截面",
+        "constraint": 3,
+        "segments": 9,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "后底角柱座",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "后中部柱座截面",
+        "constraint": 3,
+        "segments": 8,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "后中部柱座",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "后顶部柱座截面",
+        "constraint": 3,
+        "segments": 6,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "后顶部柱座",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "MirrorPattern",
+        "name": "后壳三柱镜像",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "前底角柱座截面",
+        "constraint": 3,
+        "segments": 8,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "前底角柱座",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "前中部柱座截面",
+        "constraint": 3,
+        "segments": 8,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "前中部柱座",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "前顶部柱座截面",
+        "constraint": 3,
+        "segments": 6,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "前顶部柱座",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "MirrorPattern",
+        "name": "前壳三柱镜像",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "前壳六处盲孔布局",
+        "constraint": 3,
+        "segments": 8,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "前壳六处盲孔",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "后壳六处通孔布局",
+        "constraint": 3,
+        "segments": 8,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "后壳六处通孔",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "RefPlane",
+        "name": "后座承压面",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "底角开放沉槽轮廓",
+        "constraint": 3,
+        "segments": 7,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "底角开放沉槽",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "中部开放沉槽轮廓",
+        "constraint": 3,
+        "segments": 6,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "中部开放沉槽",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "顶部开放沉槽轮廓",
+        "constraint": 3,
+        "segments": 6,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "顶部开放沉槽",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "MirrorPattern",
+        "name": "后座三槽镜像",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "Fillet",
+        "name": "六槽外缘滚圆",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "Fillet",
+        "name": "前壳柱底滚圆",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "Fillet",
+        "name": "后壳柱底滚圆",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "标识原始节点及外轮廓",
+        "constraint": 3,
+        "segments": 30,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "前壳标识凹刻",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "RefPlane",
+        "name": "隔板让位起始面",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "隔板双阶轮廓",
+        "constraint": 3,
+        "segments": 10,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "相机隔板双阶让位",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "RefPlane",
+        "name": "筋台修剪起始面",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "降台限界",
+        "constraint": 3,
+        "segments": 6,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "相机中心筋降台",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "RefPlane",
+        "name": "颈窗分型面",
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ProfileFeature",
+        "name": "颈窗双槽轮廓",
+        "constraint": 3,
+        "segments": 16,
+        "error": 0,
+        "warning": false
+      },
+      {
+        "type": "ICE",
+        "name": "相机颈窗及双侧圆底槽",
+        "error": 0,
+        "warning": false
+      }
+    ],
+    "bodies": [
+      {
+        "name": "相机颈窗及双侧圆底槽",
+        "volume_mm3": 64334.9087448635,
+        "area_mm2": 61729.89257725875,
+        "center_mm": [
+          -0.00268995941729121,
+          682.7925224283747,
+          10.866320572267059
+        ],
+        "faces": 222
+      },
+      {
+        "name": "后壳柱底滚圆",
+        "volume_mm3": 105552.09823075314,
+        "area_mm2": 104992.74000388058,
+        "center_mm": [
+          -0.004840570882442887,
+          683.0409776232735,
+          -82.16786482521302
+        ],
+        "faces": 232
+      }
+    ]
+  },
+  "bindings": {
+    "D4@纵剖公切轮廓": "\"端部半径\"",
+    "D6@纵剖公切轮廓": "\"拱心高度\"",
+    "D7@纵剖公切轮廓": "\"拱半径\"",
+    "D10@纵剖公切轮廓": "\"端部半径\"",
+    "D13@纵剖公切轮廓": "\"端部半径\"",
+    "D15@纵剖公切轮廓": "\"拱心高度\"",
+    "D16@纵剖公切轮廓": "\"拱半径\"",
+    "D19@纵剖公切轮廓": "\"端部半径\"",
+    "D4@腰线共切轮廓": "\"底角半径\"",
+    "D5@腰线共切轮廓": "\"底角半径\"",
+    "D6@腰线共切轮廓": "\"底弧半径\"",
+    "D7@腰线共切轮廓": "\"底弧半径\"",
+    "D10@腰线共切轮廓": "\"侧肩半径\"",
+    "D13@腰线共切轮廓": "\"侧肩半径\"",
+    "D16@腰线共切轮廓": "\"侧肩半径\"",
+    "D19@腰线共切轮廓": "\"侧肩半径\"",
+    "D20@腰线共切轮廓": "\"腰弧半径\"",
+    "D21@腰线共切轮廓": "\"腰弧半径\"",
+    "D1@等厚壳体": "\"壳厚\"",
+    "D5@隔板两侧内壁": "\"腰弧半径\"+\"壳厚\"",
+    "D8@隔板两侧内壁": "\"腰弧半径\"+\"壳厚\"",
+    "D5@前壁中心筋截面": "\"端部半径\"-\"壳厚\"",
+    "D7@前壁中心筋截面": "\"拱心高度\"",
+    "D8@前壁中心筋截面": "\"拱半径\"-\"壳厚\"-\"筋高\"",
+    "D9@前壁中心筋截面": "\"拱半径\"-\"壳厚\"",
+    "D16@前壁中心筋截面": "\"前筋起始深度\"",
+    "D1@前壁中心筋": "\"中心筋厚\"",
+    "D5@后壁中心筋截面": "\"端部半径\"-\"壳厚\"",
+    "D7@后壁中心筋截面": "\"拱心高度\"",
+    "D8@后壁中心筋截面": "\"拱半径\"-\"壳厚\"-\"筋高\"",
+    "D9@后壁中心筋截面": "\"拱半径\"-\"壳厚\"",
+    "D16@后壁中心筋截面": "\"后筋起始深度\"",
+    "D1@后壁中心筋": "\"中心筋厚\"",
+    "D3@后底角柱座截面": "\"底角轴X\"",
+    "D4@后底角柱座截面": "\"底角轴Y\"",
+    "D5@后底角柱座截面": "\"后座半径\"",
+    "D6@后底角柱座截面": "\"柱侧圆角\"",
+    "D7@后底角柱座截面": "\"柱侧圆角\"",
+    "D8@后底角柱座截面": "605mm+\"壳厚\"",
+    "D9@后底角柱座截面": "7.5mm-\"壳厚\"",
+    "D11@后底角柱座截面": "87.8125mm-\"壳厚\"",
+    "D3@后中部柱座截面": "\"中部轴X\"",
+    "D4@后中部柱座截面": "\"中部轴Y\"",
+    "D5@后中部柱座截面": "\"后座半径\"",
+    "D6@后中部柱座截面": "\"柱侧圆角\"",
+    "D7@后中部柱座截面": "\"柱侧圆角\"",
+    "D10@后中部柱座截面": "1039.130930062098mm+\"壳厚\"",
+    "D11@后中部柱座截面": "15mm-\"壳厚\"",
+    "D13@后中部柱座截面": "87.8125mm-\"壳厚\"",
+    "D3@后顶部柱座截面": "\"顶部轴X\"",
+    "D4@后顶部柱座截面": "\"顶部轴Y\"",
+    "D5@后顶部柱座截面": "\"后座半径\"",
+    "D6@后顶部柱座截面": "\"柱侧圆角\"",
+    "D7@后顶部柱座截面": "\"柱侧圆角\"",
+    "D10@后顶部柱座截面": "15mm-\"壳厚\"",
+    "D3@前底角柱座截面": "\"底角轴X\"",
+    "D4@前底角柱座截面": "\"底角轴Y\"",
+    "D5@前底角柱座截面": "\"前柱半径\"",
+    "D6@前底角柱座截面": "\"柱侧圆角\"",
+    "D7@前底角柱座截面": "\"柱侧圆角\"",
+    "D8@前底角柱座截面": "605mm+\"壳厚\"",
+    "D9@前底角柱座截面": "7.5mm-\"壳厚\"",
+    "D11@前底角柱座截面": "87.8125mm-\"壳厚\"",
+    "D3@前中部柱座截面": "\"中部轴X\"",
+    "D4@前中部柱座截面": "\"中部轴Y\"",
+    "D5@前中部柱座截面": "\"前柱半径\"",
+    "D6@前中部柱座截面": "\"柱侧圆角\"",
+    "D7@前中部柱座截面": "\"柱侧圆角\"",
+    "D10@前中部柱座截面": "1039.130930062098mm+\"壳厚\"",
+    "D11@前中部柱座截面": "15mm-\"壳厚\"",
+    "D13@前中部柱座截面": "87.8125mm-\"壳厚\"",
+    "D3@前顶部柱座截面": "\"顶部轴X\"",
+    "D4@前顶部柱座截面": "\"顶部轴Y\"",
+    "D5@前顶部柱座截面": "\"前柱半径\"",
+    "D6@前顶部柱座截面": "\"柱侧圆角\"",
+    "D7@前顶部柱座截面": "\"柱侧圆角\"",
+    "D10@前顶部柱座截面": "15mm-\"壳厚\"",
+    "D3@前壳六处盲孔布局": "\"底角轴X\"",
+    "D4@前壳六处盲孔布局": "\"底角轴Y\"",
+    "D5@前壳六处盲孔布局": "\"前柱盲孔直径\"",
+    "D6@前壳六处盲孔布局": "\"底角轴X\"",
+    "D7@前壳六处盲孔布局": "\"底角轴Y\"",
+    "D8@前壳六处盲孔布局": "\"前柱盲孔直径\"",
+    "D9@前壳六处盲孔布局": "\"中部轴X\"",
+    "D10@前壳六处盲孔布局": "\"中部轴Y\"",
+    "D11@前壳六处盲孔布局": "\"前柱盲孔直径\"",
+    "D12@前壳六处盲孔布局": "\"中部轴X\"",
+    "D13@前壳六处盲孔布局": "\"中部轴Y\"",
+    "D14@前壳六处盲孔布局": "\"前柱盲孔直径\"",
+    "D15@前壳六处盲孔布局": "\"顶部轴X\"",
+    "D16@前壳六处盲孔布局": "\"顶部轴Y\"",
+    "D17@前壳六处盲孔布局": "\"前柱盲孔直径\"",
+    "D18@前壳六处盲孔布局": "\"顶部轴X\"",
+    "D19@前壳六处盲孔布局": "\"顶部轴Y\"",
+    "D20@前壳六处盲孔布局": "\"前柱盲孔直径\"",
+    "D3@后壳六处通孔布局": "\"底角轴X\"",
+    "D4@后壳六处通孔布局": "\"底角轴Y\"",
+    "D5@后壳六处通孔布局": "\"后柱通孔直径\"",
+    "D6@后壳六处通孔布局": "\"底角轴X\"",
+    "D7@后壳六处通孔布局": "\"底角轴Y\"",
+    "D8@后壳六处通孔布局": "\"后柱通孔直径\"",
+    "D9@后壳六处通孔布局": "\"中部轴X\"",
+    "D10@后壳六处通孔布局": "\"中部轴Y\"",
+    "D11@后壳六处通孔布局": "\"后柱通孔直径\"",
+    "D12@后壳六处通孔布局": "\"中部轴X\"",
+    "D13@后壳六处通孔布局": "\"中部轴Y\"",
+    "D14@后壳六处通孔布局": "\"后柱通孔直径\"",
+    "D15@后壳六处通孔布局": "\"顶部轴X\"",
+    "D16@后壳六处通孔布局": "\"顶部轴Y\"",
+    "D17@后壳六处通孔布局": "\"后柱通孔直径\"",
+    "D18@后壳六处通孔布局": "\"顶部轴X\"",
+    "D19@后壳六处通孔布局": "\"顶部轴Y\"",
+    "D20@后壳六处通孔布局": "\"后柱通孔直径\""
+  }
+}

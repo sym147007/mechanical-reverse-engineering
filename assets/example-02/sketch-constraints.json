@@ -1,0 +1,2699 @@
+{
+  "sketches": [
+    {
+      "name": "纵剖公切轮廓",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 2,
+        "swConstraintType_TANGENT": 12,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 13,
+        "swConstraintType_RADIUS": 6
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 2,
+          "value_si": 0.6250000000000003
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.02
+        },
+        "D5": {
+          "driven_state": 2,
+          "value_si": 0.005000000000000182
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 0.6869534337300001
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.04
+        },
+        "D8": {
+          "driven_state": 2,
+          "value_si": 0.010000000000000018
+        },
+        "D9": {
+          "driven_state": 2,
+          "value_si": 0.7449999999999999
+        },
+        "D10": {
+          "driven_state": 1,
+          "value_si": 0.02
+        },
+        "D11": {
+          "driven_state": 2,
+          "value_si": 0.06999999999999987
+        },
+        "D12": {
+          "driven_state": 2,
+          "value_si": 0.7449999999999997
+        },
+        "D13": {
+          "driven_state": 1,
+          "value_si": 0.02
+        },
+        "D14": {
+          "driven_state": 2,
+          "value_si": 0.0749999999999993
+        },
+        "D15": {
+          "driven_state": 1,
+          "value_si": 0.6869534337300001
+        },
+        "D16": {
+          "driven_state": 1,
+          "value_si": 0.04
+        },
+        "D17": {
+          "driven_state": 2,
+          "value_si": 0.08000000000000014
+        },
+        "D18": {
+          "driven_state": 2,
+          "value_si": 0.6250000000000002
+        },
+        "D19": {
+          "driven_state": 1,
+          "value_si": 0.02
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "腰线共切轮廓",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 2,
+        "swConstraintType_TANGENT": 12,
+        "swConstraintType_HORIZONTAL": 2,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 11,
+        "swConstraintType_RADIUS": 9
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 2,
+          "value_si": 0.6049999999999995
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.0075
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.0075
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 0.0878125
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.0878125
+        },
+        "D8": {
+          "driven_state": 2,
+          "value_si": 0.0650000000000002
+        },
+        "D9": {
+          "driven_state": 2,
+          "value_si": 0.625
+        },
+        "D10": {
+          "driven_state": 1,
+          "value_si": 0.015
+        },
+        "D11": {
+          "driven_state": 2,
+          "value_si": 0.034999999999999934
+        },
+        "D12": {
+          "driven_state": 2,
+          "value_si": 0.7500000000000002
+        },
+        "D13": {
+          "driven_state": 1,
+          "value_si": 0.015000000000000013
+        },
+        "D14": {
+          "driven_state": 2,
+          "value_si": 0.034999999999999934
+        },
+        "D15": {
+          "driven_state": 2,
+          "value_si": 0.7500000000000002
+        },
+        "D16": {
+          "driven_state": 1,
+          "value_si": 0.01500000000000003
+        },
+        "D17": {
+          "driven_state": 2,
+          "value_si": 0.0650000000000002
+        },
+        "D18": {
+          "driven_state": 2,
+          "value_si": 0.625
+        },
+        "D20": {
+          "driven_state": 1,
+          "value_si": 1.03913093006
+        },
+        "D21": {
+          "driven_state": 1,
+          "value_si": 1.03913093006
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "隔板两侧内壁",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_HORIZONTAL": 3,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 8,
+        "swConstraintType_RADIUS": 2
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 1.0731163126199998
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.9330479150300001
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 1.04113093006
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 1.0731163126199998
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.9330479150300001
+        },
+        "D8": {
+          "driven_state": 1,
+          "value_si": 1.04113093006
+        },
+        "D9": {
+          "driven_state": 2,
+          "value_si": 0.7409999999999995
+        },
+        "D10": {
+          "driven_state": 2,
+          "value_si": 0.7389999999999999
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "隔板矩形通口轮廓",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 10
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.04225
+        },
+        "D4": {
+          "driven_state": 2,
+          "value_si": 0.060250000000000005
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.04225
+        },
+        "D6": {
+          "driven_state": 2,
+          "value_si": 0.060250000000000005
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.04225000000000001
+        },
+        "D8": {
+          "driven_state": 2,
+          "value_si": 0.00024999999999999995
+        },
+        "D9": {
+          "driven_state": 1,
+          "value_si": 0.04225000000000001
+        },
+        "D10": {
+          "driven_state": 2,
+          "value_si": 0.00024999999999999995
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "前壁中心筋截面",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_TANGENT": 7,
+        "swConstraintType_PERPENDICULAR": 1,
+        "swConstraintType_PARALLEL": 2,
+        "swConstraintType_HORIZONTAL": 2,
+        "swConstraintType_VERTICAL": 2,
+        "swConstraintType_DISTANCE": 14,
+        "swConstraintType_RADIUS": 4
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 2,
+          "value_si": 0.010000000000000018
+        },
+        "D4": {
+          "driven_state": 2,
+          "value_si": 0.745
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.017999999999999978
+        },
+        "D6": {
+          "driven_state": 2,
+          "value_si": 0.005000000000000269
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.6869534337300001
+        },
+        "D8": {
+          "driven_state": 1,
+          "value_si": 0.033
+        },
+        "D9": {
+          "driven_state": 1,
+          "value_si": 0.038
+        },
+        "D10": {
+          "driven_state": 2,
+          "value_si": 0.0050000000000000044
+        },
+        "D11": {
+          "driven_state": 2,
+          "value_si": 0.0032499999999999946
+        },
+        "D12": {
+          "driven_state": 2,
+          "value_si": 0.734
+        },
+        "D13": {
+          "driven_state": 2,
+          "value_si": 0.00025000000000000044
+        },
+        "D14": {
+          "driven_state": 2,
+          "value_si": 0.737
+        },
+        "D15": {
+          "driven_state": 2,
+          "value_si": 0.645
+        },
+        "D16": {
+          "driven_state": 1,
+          "value_si": 0.02360829852
+        },
+        "D17": {
+          "driven_state": 2,
+          "value_si": 0.6454891363922013
+        },
+        "D18": {
+          "driven_state": 2,
+          "value_si": 0.6491317372621034
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "后壁中心筋截面",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_TANGENT": 8,
+        "swConstraintType_PERPENDICULAR": 1,
+        "swConstraintType_PARALLEL": 2,
+        "swConstraintType_HORIZONTAL": 3,
+        "swConstraintType_VERTICAL": 2,
+        "swConstraintType_DISTANCE": 14,
+        "swConstraintType_RADIUS": 4
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 2,
+          "value_si": 0.06999999999999987
+        },
+        "D4": {
+          "driven_state": 2,
+          "value_si": 0.7450000000000003
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.01799999999999999
+        },
+        "D6": {
+          "driven_state": 2,
+          "value_si": 0.0749999999999993
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.6869534337300001
+        },
+        "D8": {
+          "driven_state": 1,
+          "value_si": 0.033
+        },
+        "D9": {
+          "driven_state": 1,
+          "value_si": 0.038
+        },
+        "D10": {
+          "driven_state": 2,
+          "value_si": 0.004999999999999782
+        },
+        "D11": {
+          "driven_state": 2,
+          "value_si": 0.06325000000000006
+        },
+        "D12": {
+          "driven_state": 2,
+          "value_si": 0.7340000000000004
+        },
+        "D13": {
+          "driven_state": 2,
+          "value_si": 0.06024999999999983
+        },
+        "D14": {
+          "driven_state": 2,
+          "value_si": 0.737
+        },
+        "D15": {
+          "driven_state": 2,
+          "value_si": 0.6284322935999997
+        },
+        "D16": {
+          "driven_state": 1,
+          "value_si": 0.09942946193
+        },
+        "D17": {
+          "driven_state": 2,
+          "value_si": 0.6289214299922008
+        },
+        "D18": {
+          "driven_state": 2,
+          "value_si": 0.6325640308621028
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "左肩开口轮廓",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 15
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.07933811913723506
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.685
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.08949999999999991
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 0.685
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.08949999999999991
+        },
+        "D8": {
+          "driven_state": 1,
+          "value_si": 0.693
+        },
+        "D9": {
+          "driven_state": 1,
+          "value_si": 0.07933811913723506
+        },
+        "D10": {
+          "driven_state": 1,
+          "value_si": 0.693
+        },
+        "D11": {
+          "driven_state": 2,
+          "value_si": 0.03
+        },
+        "D12": {
+          "driven_state": 1,
+          "value_si": 0.7385
+        },
+        "D13": {
+          "driven_state": 1,
+          "value_si": 0.019500000000000055
+        },
+        "D15": {
+          "driven_state": 2,
+          "value_si": 0.03
+        },
+        "D17": {
+          "driven_state": 1,
+          "value_si": 0.08949999999999991
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "右肩开口轮廓",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 19,
+        "swConstraintType_RADIUS": 2
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.08114929129518805
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.685
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.08949999999999991
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 0.685
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.08949999999999991
+        },
+        "D8": {
+          "driven_state": 1,
+          "value_si": 0.693
+        },
+        "D9": {
+          "driven_state": 1,
+          "value_si": 0.08114929129518805
+        },
+        "D10": {
+          "driven_state": 1,
+          "value_si": 0.693
+        },
+        "D11": {
+          "driven_state": 1,
+          "value_si": 0.07916291105071464
+        },
+        "D12": {
+          "driven_state": 1,
+          "value_si": 0.6947669902912621
+        },
+        "D13": {
+          "driven_state": 2,
+          "value_si": 0.03
+        },
+        "D14": {
+          "driven_state": 1,
+          "value_si": 0.7385
+        },
+        "D15": {
+          "driven_state": 1,
+          "value_si": 0.019500000000000055
+        },
+        "D16": {
+          "driven_state": 2,
+          "value_si": 0.6890000000000001
+        },
+        "D17": {
+          "driven_state": 2,
+          "value_si": 0.03
+        },
+        "D19": {
+          "driven_state": 1,
+          "value_si": 0.07916291105071464
+        },
+        "D21": {
+          "driven_state": 1,
+          "value_si": 0.08949999999999991
+        },
+        "D22": {
+          "driven_state": 2,
+          "value_si": 0.0020000000000000157
+        },
+        "D27": {
+          "driven_state": 2,
+          "value_si": 0.0020000000000000018
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "后窗圆角轮廓",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 3,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 12,
+        "swConstraintType_RADIUS": 2
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.05
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.05
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.04999999999999999
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 0.03999999999999999
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.03000000000000001
+        },
+        "D8": {
+          "driven_state": 2,
+          "value_si": 0.06000000000000002
+        },
+        "D9": {
+          "driven_state": 1,
+          "value_si": 0.03000000000000001
+        },
+        "D10": {
+          "driven_state": 2,
+          "value_si": 0.05999999999999997
+        },
+        "D11": {
+          "driven_state": 1,
+          "value_si": 0.04999999999999999
+        },
+        "D12": {
+          "driven_state": 1,
+          "value_si": 0.04000000000000001
+        },
+        "D13": {
+          "driven_state": 1,
+          "value_si": 0.019999999999999997
+        },
+        "D14": {
+          "driven_state": 1,
+          "value_si": 0.020000000000000004
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "前窗圆角轮廓",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 14,
+        "swConstraintType_RADIUS": 2
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.05
+        },
+        "D4": {
+          "driven_state": 2,
+          "value_si": 0.5900000000000001
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.05
+        },
+        "D6": {
+          "driven_state": 2,
+          "value_si": 0.5899999999999997
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.05
+        },
+        "D8": {
+          "driven_state": 1,
+          "value_si": 0.63
+        },
+        "D9": {
+          "driven_state": 1,
+          "value_si": 0.034999999999999934
+        },
+        "D10": {
+          "driven_state": 2,
+          "value_si": 0.6449999999999999
+        },
+        "D11": {
+          "driven_state": 1,
+          "value_si": 0.034999999999999934
+        },
+        "D12": {
+          "driven_state": 2,
+          "value_si": 0.6450000000000004
+        },
+        "D13": {
+          "driven_state": 1,
+          "value_si": 0.05
+        },
+        "D14": {
+          "driven_state": 1,
+          "value_si": 0.63
+        },
+        "D15": {
+          "driven_state": 1,
+          "value_si": 0.015000000000000013
+        },
+        "D16": {
+          "driven_state": 1,
+          "value_si": 0.015
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "后底角柱座截面",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 2,
+        "swConstraintType_TANGENT": 7,
+        "swConstraintType_HORIZONTAL": 3,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 6,
+        "swConstraintType_RADIUS": 5
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.06829282054000001
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.60874144944
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.005249999999999977
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 0.002
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.002
+        },
+        "D8": {
+          "driven_state": 1,
+          "value_si": 0.607
+        },
+        "D9": {
+          "driven_state": 1,
+          "value_si": 0.0055
+        },
+        "D10": {
+          "driven_state": 2,
+          "value_si": 0.6578125000000135
+        },
+        "D11": {
+          "driven_state": 1,
+          "value_si": 0.0858125
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "后中部柱座截面",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 2,
+        "swConstraintType_TANGENT": 6,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 7,
+        "swConstraintType_RADIUS": 6
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.07670711389
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.62399701226
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.005249999999999913
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 0.0020000000000000608
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.002
+        },
+        "D8": {
+          "driven_state": 1,
+          "value_si": 1.0731163126199998
+        },
+        "D9": {
+          "driven_state": 1,
+          "value_si": 0.9330479150300001
+        },
+        "D10": {
+          "driven_state": 1,
+          "value_si": 1.04113093006
+        },
+        "D11": {
+          "driven_state": 1,
+          "value_si": 0.013
+        },
+        "D12": {
+          "driven_state": 2,
+          "value_si": 0.6578125000002523
+        },
+        "D13": {
+          "driven_state": 1,
+          "value_si": 0.0858125
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "后顶部柱座截面",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_TANGENT": 4,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 6,
+        "swConstraintType_RADIUS": 4
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.042332491220000004
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.75918134372
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.005250000000000027
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 0.002
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.002
+        },
+        "D8": {
+          "driven_state": 2,
+          "value_si": 0.03500000000000028
+        },
+        "D9": {
+          "driven_state": 2,
+          "value_si": 0.7500000000000002
+        },
+        "D10": {
+          "driven_state": 1,
+          "value_si": 0.012999999999999944
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "前底角柱座截面",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 2,
+        "swConstraintType_TANGENT": 6,
+        "swConstraintType_HORIZONTAL": 2,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 6,
+        "swConstraintType_RADIUS": 5
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.06829282054000001
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.60874144944
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.003289999999999992
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 0.002000000000000039
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.002
+        },
+        "D8": {
+          "driven_state": 1,
+          "value_si": 0.607
+        },
+        "D9": {
+          "driven_state": 1,
+          "value_si": 0.0055
+        },
+        "D10": {
+          "driven_state": 2,
+          "value_si": 0.657812499999866
+        },
+        "D11": {
+          "driven_state": 1,
+          "value_si": 0.0858125
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "前中部柱座截面",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 2,
+        "swConstraintType_TANGENT": 6,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 7,
+        "swConstraintType_RADIUS": 6
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.07670711389
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.62399701226
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.003289999999999913
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 0.0020000000000000642
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.001999999999999982
+        },
+        "D8": {
+          "driven_state": 1,
+          "value_si": 1.0731163126199998
+        },
+        "D9": {
+          "driven_state": 1,
+          "value_si": 0.9330479150300001
+        },
+        "D10": {
+          "driven_state": 1,
+          "value_si": 1.04113093006
+        },
+        "D11": {
+          "driven_state": 1,
+          "value_si": 0.013
+        },
+        "D12": {
+          "driven_state": 2,
+          "value_si": 0.6578125000019069
+        },
+        "D13": {
+          "driven_state": 1,
+          "value_si": 0.0858125
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "前顶部柱座截面",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_TANGENT": 4,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 6,
+        "swConstraintType_RADIUS": 4
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.042332491220000004
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.75918134372
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.0032900000000000273
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 0.002
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.0019999999999999727
+        },
+        "D8": {
+          "driven_state": 2,
+          "value_si": 0.034999999999999934
+        },
+        "D9": {
+          "driven_state": 2,
+          "value_si": 0.7500000000000002
+        },
+        "D10": {
+          "driven_state": 1,
+          "value_si": 0.013000000000000095
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "前壳六处盲孔布局",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 14,
+        "swConstraintType_DIAMETER": 6
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.06829282054000001
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.60874144944
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.002579999999999999
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 0.06829282054000001
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.60874144944
+        },
+        "D8": {
+          "driven_state": 1,
+          "value_si": 0.002579999999999999
+        },
+        "D9": {
+          "driven_state": 1,
+          "value_si": 0.07670711389
+        },
+        "D10": {
+          "driven_state": 1,
+          "value_si": 0.62399701226
+        },
+        "D11": {
+          "driven_state": 1,
+          "value_si": 0.002579999999999999
+        },
+        "D12": {
+          "driven_state": 1,
+          "value_si": 0.07670711389
+        },
+        "D13": {
+          "driven_state": 1,
+          "value_si": 0.62399701226
+        },
+        "D14": {
+          "driven_state": 1,
+          "value_si": 0.002579999999999999
+        },
+        "D15": {
+          "driven_state": 1,
+          "value_si": 0.042332491220000004
+        },
+        "D16": {
+          "driven_state": 1,
+          "value_si": 0.75918134372
+        },
+        "D17": {
+          "driven_state": 1,
+          "value_si": 0.002579999999999999
+        },
+        "D18": {
+          "driven_state": 1,
+          "value_si": 0.042332491220000004
+        },
+        "D19": {
+          "driven_state": 1,
+          "value_si": 0.75918134372
+        },
+        "D20": {
+          "driven_state": 1,
+          "value_si": 0.002579999999999999
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "后壳六处通孔布局",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 14,
+        "swConstraintType_DIAMETER": 6
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.06829282054000001
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.60874144944
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.0033999999999999864
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 0.06829282054000001
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.60874144944
+        },
+        "D8": {
+          "driven_state": 1,
+          "value_si": 0.0033999999999999864
+        },
+        "D9": {
+          "driven_state": 1,
+          "value_si": 0.07670711389
+        },
+        "D10": {
+          "driven_state": 1,
+          "value_si": 0.62399701226
+        },
+        "D11": {
+          "driven_state": 1,
+          "value_si": 0.0033999999999999864
+        },
+        "D12": {
+          "driven_state": 1,
+          "value_si": 0.07670711389
+        },
+        "D13": {
+          "driven_state": 1,
+          "value_si": 0.62399701226
+        },
+        "D14": {
+          "driven_state": 1,
+          "value_si": 0.0033999999999999864
+        },
+        "D15": {
+          "driven_state": 1,
+          "value_si": 0.042332491220000004
+        },
+        "D16": {
+          "driven_state": 1,
+          "value_si": 0.75918134372
+        },
+        "D17": {
+          "driven_state": 1,
+          "value_si": 0.0034000000000000002
+        },
+        "D18": {
+          "driven_state": 1,
+          "value_si": 0.042332491220000004
+        },
+        "D19": {
+          "driven_state": 1,
+          "value_si": 0.75918134372
+        },
+        "D20": {
+          "driven_state": 1,
+          "value_si": 0.0034000000000000002
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "底角开放沉槽轮廓",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 12,
+        "swConstraintType_RADIUS": 1
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.06504282054
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.60874144944
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.06829282054000001
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 0.61199144944
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.08229282054
+        },
+        "D8": {
+          "driven_state": 1,
+          "value_si": 0.61199144944
+        },
+        "D9": {
+          "driven_state": 1,
+          "value_si": 0.08229282054
+        },
+        "D10": {
+          "driven_state": 1,
+          "value_si": 0.59874144944
+        },
+        "D11": {
+          "driven_state": 1,
+          "value_si": 0.06504282054
+        },
+        "D12": {
+          "driven_state": 1,
+          "value_si": 0.59874144944
+        },
+        "D13": {
+          "driven_state": 1,
+          "value_si": 0.003249999999999975
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "中部开放沉槽轮廓",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 11
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.07670711389
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.6207470122600001
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.07670711389
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 0.62724701226
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.08870711389000001
+        },
+        "D8": {
+          "driven_state": 1,
+          "value_si": 0.62724701226
+        },
+        "D9": {
+          "driven_state": 1,
+          "value_si": 0.08870711389000001
+        },
+        "D10": {
+          "driven_state": 1,
+          "value_si": 0.6207470122600001
+        },
+        "D11": {
+          "driven_state": 1,
+          "value_si": 0.07670711389
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "顶部开放沉槽轮廓",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 11
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.044630588258856276
+        },
+        "D4": {
+          "driven_state": 1,
+          "value_si": 0.7568832466811436
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.040034394181143726
+        },
+        "D6": {
+          "driven_state": 1,
+          "value_si": 0.7614794407588563
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.048519675555382294
+        },
+        "D8": {
+          "driven_state": 1,
+          "value_si": 0.7699647221330949
+        },
+        "D9": {
+          "driven_state": 1,
+          "value_si": 0.05311586963309485
+        },
+        "D10": {
+          "driven_state": 1,
+          "value_si": 0.7653685280553822
+        },
+        "D11": {
+          "driven_state": 1,
+          "value_si": 0.042332491220000004
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "标识原始节点及外轮廓",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 58
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 2,
+          "value_si": 0.00490256108401053
+        },
+        "D4": {
+          "driven_state": 2,
+          "value_si": 0.6391235996109037
+        },
+        "D5": {
+          "driven_state": 2,
+          "value_si": 0.007108383023933165
+        },
+        "D6": {
+          "driven_state": 2,
+          "value_si": 0.632166853392447
+        },
+        "D7": {
+          "driven_state": 2,
+          "value_si": 0.003267107250616528
+        },
+        "D8": {
+          "driven_state": 2,
+          "value_si": 0.6333446437873516
+        },
+        "D9": {
+          "driven_state": 2,
+          "value_si": 0.00265828298112165
+        },
+        "D10": {
+          "driven_state": 2,
+          "value_si": 0.635795291047888
+        },
+        "D11": {
+          "driven_state": 2,
+          "value_si": 0.0029550119958774374
+        },
+        "D12": {
+          "driven_state": 2,
+          "value_si": 0.6383271017369296
+        },
+        "D13": {
+          "driven_state": 2,
+          "value_si": 0.004908283040547805
+        },
+        "D14": {
+          "driven_state": 2,
+          "value_si": 0.632166853392447
+        },
+        "D15": {
+          "driven_state": 2,
+          "value_si": 0.004850713817425773
+        },
+        "D16": {
+          "driven_state": 2,
+          "value_si": 0.6413650948377233
+        },
+        "D17": {
+          "driven_state": 2,
+          "value_si": 0.009448617514980556
+        },
+        "D18": {
+          "driven_state": 2,
+          "value_si": 0.6493285127386861
+        },
+        "D19": {
+          "driven_state": 2,
+          "value_si": 0.005786328728011502
+        },
+        "D20": {
+          "driven_state": 2,
+          "value_si": 0.6398084248596231
+        },
+        "D21": {
+          "driven_state": 2,
+          "value_si": 0.011269792561136537
+        },
+        "D22": {
+          "driven_state": 2,
+          "value_si": 0.6493016716207207
+        },
+        "D23": {
+          "driven_state": 2,
+          "value_si": 0.007454620076961526
+        },
+        "D24": {
+          "driven_state": 2,
+          "value_si": 0.6554755479110556
+        },
+        "D25": {
+          "driven_state": 2,
+          "value_si": 0.013654437680003783
+        },
+        "D26": {
+          "driven_state": 2,
+          "value_si": 0.6554730699034456
+        },
+        "D27": {
+          "driven_state": 2,
+          "value_si": 0.00535462007696164
+        },
+        "D28": {
+          "driven_state": 2,
+          "value_si": 0.6554755479110559
+        },
+        "D29": {
+          "driven_state": 2,
+          "value_si": 0.01575462001865978
+        },
+        "D30": {
+          "driven_state": 2,
+          "value_si": 0.6554754596390502
+        },
+        "D31": {
+          "driven_state": 2,
+          "value_si": 0.007391831022341207
+        },
+        "D32": {
+          "driven_state": 2,
+          "value_si": 0.6559830934795379
+        },
+        "D33": {
+          "driven_state": 2,
+          "value_si": 0.0016172558394607292
+        },
+        "D34": {
+          "driven_state": 2,
+          "value_si": 0.643576711391235
+        },
+        "D35": {
+          "driven_state": 2,
+          "value_si": 0.007802472031979885
+        },
+        "D36": {
+          "driven_state": 2,
+          "value_si": 0.6538629116660979
+        },
+        "D37": {
+          "driven_state": 2,
+          "value_si": 0.007121095142875033
+        },
+        "D38": {
+          "driven_state": 2,
+          "value_si": 0.6514807522401597
+        },
+        "D39": {
+          "driven_state": 2,
+          "value_si": 0.005320168166507906
+        },
+        "D40": {
+          "driven_state": 2,
+          "value_si": 0.6563269146710903
+        },
+        "D41": {
+          "driven_state": 2,
+          "value_si": 0.0011352874411631696
+        },
+        "D42": {
+          "driven_state": 2,
+          "value_si": 0.6436830172181459
+        },
+        "D43": {
+          "driven_state": 2,
+          "value_si": 0.004456730852545701
+        },
+        "D44": {
+          "driven_state": 2,
+          "value_si": 0.6575780107882058
+        },
+        "D45": {
+          "driven_state": 2,
+          "value_si": 0.004773959896187418
+        },
+        "D46": {
+          "driven_state": 2,
+          "value_si": 0.6576250247142225
+        },
+        "D47": {
+          "driven_state": 2,
+          "value_si": 0.005320515058644449
+        },
+        "D48": {
+          "driven_state": 2,
+          "value_si": 0.6592209463491433
+        },
+        "D49": {
+          "driven_state": 2,
+          "value_si": 0.0057204774895784575
+        },
+        "D50": {
+          "driven_state": 2,
+          "value_si": 0.6593053453074971
+        },
+        "D51": {
+          "driven_state": 2,
+          "value_si": 0.004626995858458649
+        },
+        "D52": {
+          "driven_state": 2,
+          "value_si": 0.6533027734441474
+        },
+        "D53": {
+          "driven_state": 2,
+          "value_si": 0.003333843726621317
+        },
+        "D54": {
+          "driven_state": 2,
+          "value_si": 0.6534275819839299
+        },
+        "D55": {
+          "driven_state": 2,
+          "value_si": 0.005504367928216243
+        },
+        "D56": {
+          "driven_state": 2,
+          "value_si": 0.6516870612746894
+        },
+        "D57": {
+          "driven_state": 2,
+          "value_si": 0.0029447501886736074
+        },
+        "D58": {
+          "driven_state": 2,
+          "value_si": 0.6521230589382064
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "隔板双阶轮廓",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 18
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.03000000000000001
+        },
+        "D4": {
+          "driven_state": 2,
+          "value_si": 0.032
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.03000000000000001
+        },
+        "D6": {
+          "driven_state": 2,
+          "value_si": 0.032
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.029999999999999995
+        },
+        "D8": {
+          "driven_state": 2,
+          "value_si": 0.007250000000000001
+        },
+        "D9": {
+          "driven_state": 1,
+          "value_si": 0.026
+        },
+        "D10": {
+          "driven_state": 2,
+          "value_si": 0.00725
+        },
+        "D11": {
+          "driven_state": 1,
+          "value_si": 0.026000000000000002
+        },
+        "D12": {
+          "driven_state": 1,
+          "value_si": 0.0017500000000000005
+        },
+        "D13": {
+          "driven_state": 1,
+          "value_si": 0.026000000000000002
+        },
+        "D14": {
+          "driven_state": 1,
+          "value_si": 0.0017500000000000003
+        },
+        "D15": {
+          "driven_state": 1,
+          "value_si": 0.026
+        },
+        "D16": {
+          "driven_state": 2,
+          "value_si": 0.007250000000000001
+        },
+        "D17": {
+          "driven_state": 1,
+          "value_si": 0.029999999999999995
+        },
+        "D18": {
+          "driven_state": 2,
+          "value_si": 0.007249999999999999
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "降台限界",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 10
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 2,
+          "value_si": 0.0030000000000000005
+        },
+        "D4": {
+          "driven_state": 2,
+          "value_si": 0.031999999999999994
+        },
+        "D5": {
+          "driven_state": 2,
+          "value_si": 0.0030000000000000005
+        },
+        "D6": {
+          "driven_state": 2,
+          "value_si": 0.031999999999999994
+        },
+        "D7": {
+          "driven_state": 2,
+          "value_si": 0.0030000000000000005
+        },
+        "D8": {
+          "driven_state": 1,
+          "value_si": 0.0017500000000000003
+        },
+        "D9": {
+          "driven_state": 2,
+          "value_si": 0.0030000000000000005
+        },
+        "D10": {
+          "driven_state": 1,
+          "value_si": 0.0017500000000000003
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    },
+    {
+      "name": "颈窗双槽轮廓",
+      "state": 3,
+      "relations": {
+        "swConstraintType_COINCIDENT": 1,
+        "swConstraintType_HORIZONTAL": 1,
+        "swConstraintType_VERTICAL": 1,
+        "swConstraintType_DISTANCE": 30,
+        "swConstraintType_RADIUS": 6
+      },
+      "dimensions": {
+        "D1": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D2": {
+          "driven_state": 2,
+          "value_si": 0.01
+        },
+        "D3": {
+          "driven_state": 1,
+          "value_si": 0.023000000000000083
+        },
+        "D4": {
+          "driven_state": 2,
+          "value_si": 0.7579999999999999
+        },
+        "D5": {
+          "driven_state": 1,
+          "value_si": 0.023000000000000083
+        },
+        "D6": {
+          "driven_state": 2,
+          "value_si": 0.7580000000000001
+        },
+        "D7": {
+          "driven_state": 1,
+          "value_si": 0.025
+        },
+        "D8": {
+          "driven_state": 1,
+          "value_si": 0.756
+        },
+        "D9": {
+          "driven_state": 1,
+          "value_si": 0.025
+        },
+        "D10": {
+          "driven_state": 1,
+          "value_si": 0.75
+        },
+        "D11": {
+          "driven_state": 1,
+          "value_si": 0.026999999999999916
+        },
+        "D12": {
+          "driven_state": 2,
+          "value_si": 0.7479999999999998
+        },
+        "D13": {
+          "driven_state": 1,
+          "value_si": 0.028
+        },
+        "D14": {
+          "driven_state": 2,
+          "value_si": 0.748
+        },
+        "D15": {
+          "driven_state": 1,
+          "value_si": 0.03
+        },
+        "D16": {
+          "driven_state": 1,
+          "value_si": 0.75
+        },
+        "D17": {
+          "driven_state": 1,
+          "value_si": 0.03
+        },
+        "D18": {
+          "driven_state": 2,
+          "value_si": 0.7699999999999999
+        },
+        "D19": {
+          "driven_state": 1,
+          "value_si": 0.03
+        },
+        "D20": {
+          "driven_state": 2,
+          "value_si": 0.77
+        },
+        "D21": {
+          "driven_state": 1,
+          "value_si": 0.03
+        },
+        "D22": {
+          "driven_state": 1,
+          "value_si": 0.75
+        },
+        "D23": {
+          "driven_state": 1,
+          "value_si": 0.028
+        },
+        "D24": {
+          "driven_state": 2,
+          "value_si": 0.7479999999999998
+        },
+        "D25": {
+          "driven_state": 1,
+          "value_si": 0.026999999999999916
+        },
+        "D26": {
+          "driven_state": 2,
+          "value_si": 0.7480000000000002
+        },
+        "D27": {
+          "driven_state": 1,
+          "value_si": 0.025
+        },
+        "D28": {
+          "driven_state": 1,
+          "value_si": 0.75
+        },
+        "D29": {
+          "driven_state": 1,
+          "value_si": 0.025
+        },
+        "D30": {
+          "driven_state": 1,
+          "value_si": 0.756
+        },
+        "D31": {
+          "driven_state": 1,
+          "value_si": 0.0020000000000000018
+        },
+        "D32": {
+          "driven_state": 1,
+          "value_si": 0.0020000000000000018
+        },
+        "D33": {
+          "driven_state": 1,
+          "value_si": 0.0019999999999999983
+        },
+        "D34": {
+          "driven_state": 1,
+          "value_si": 0.0020000000000000018
+        },
+        "D35": {
+          "driven_state": 1,
+          "value_si": 0.0019999999999999983
+        },
+        "D36": {
+          "driven_state": 1,
+          "value_si": 0.0020000000000000018
+        }
+      },
+      "dangling": 0,
+      "overdefined": 0,
+      "broken": 0
+    }
+  ],
+  "relations": {
+    "swConstraintType_COINCIDENT": 33,
+    "swConstraintType_TANGENT": 72,
+    "swConstraintType_HORIZONTAL": 34,
+    "swConstraintType_VERTICAL": 27,
+    "swConstraintType_DISTANCE": 346,
+    "swConstraintType_RADIUS": 68,
+    "swConstraintType_PERPENDICULAR": 2,
+    "swConstraintType_PARALLEL": 4,
+    "swConstraintType_DIAMETER": 12
+  },
+  "body_check": [
+    1,
+    1
+  ],
+  "equations": 276,
+  "model": "8af9afad7660e6d1932f774507e5d9976ee7b5156b2eac6fc5d227a211a02fe4",
+  "features": [
+    {
+      "type": "FavoriteFolder",
+      "name": "收藏",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "HistoryFolder",
+      "name": "历史记录"
+    },
+    {
+      "type": "SelectionSetFolder",
+      "name": "选择集",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "SensorFolder",
+      "name": "传感器",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "DocsFolder",
+      "name": "设计活页夹",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "DetailCabinet",
+      "name": "注解",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "InkMarkupFolder",
+      "name": "标注",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "EnvFolder",
+      "name": "光源与相机",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "SolidBodyFolder",
+      "name": "实体",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "SurfaceBodyFolder",
+      "name": "曲面实体",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "CommentsFolder",
+      "name": "备注"
+    },
+    {
+      "type": "EqnFolder",
+      "name": "方程式",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "MaterialFolder",
+      "name": "材质 <未指定>",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "RefPlane",
+      "name": "前视基准面",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "RefPlane",
+      "name": "上视基准面",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "RefPlane",
+      "name": "右视基准面",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "OriginProfileFeature",
+      "name": "原点",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ConfigTableFolder",
+      "name": "Tables",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "纵剖公切轮廓",
+      "constraint": 3,
+      "segments": 14,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "Extrusion",
+      "name": "纵剖对称拉伸",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "腰线共切轮廓",
+      "constraint": 3,
+      "segments": 14,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "收腰反侧贯穿",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "Fillet",
+      "name": "外缘成形圆角",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "Shell",
+      "name": "等厚壳体",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "RefPlane",
+      "name": "接合面",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "隔板两侧内壁",
+      "constraint": 3,
+      "segments": 6,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "隔板双向至内壁",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "RefPlane",
+      "name": "隔板下表面",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "隔板矩形通口轮廓",
+      "constraint": 3,
+      "segments": 6,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "隔板净开口",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "前壁中心筋截面",
+      "constraint": 3,
+      "segments": 15,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "前壁中心筋",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "后壁中心筋截面",
+      "constraint": 3,
+      "segments": 16,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "后壁中心筋",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "RefPlane",
+      "name": "左肩加工面",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "左肩开口轮廓",
+      "constraint": 3,
+      "segments": 9,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "左肩槽与轴孔",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "RefPlane",
+      "name": "右肩加工面",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "右肩开口轮廓",
+      "constraint": 3,
+      "segments": 11,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "右肩槽与轴孔",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "RefPlane",
+      "name": "后底窗起始面",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "后窗圆角轮廓",
+      "constraint": 3,
+      "segments": 8,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "后壳底窗",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "前窗圆角轮廓",
+      "constraint": 3,
+      "segments": 8,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "前壳底窗",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "Split",
+      "name": "接合面分壳",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "后底角柱座截面",
+      "constraint": 3,
+      "segments": 9,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "后底角柱座",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "后中部柱座截面",
+      "constraint": 3,
+      "segments": 8,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "后中部柱座",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "后顶部柱座截面",
+      "constraint": 3,
+      "segments": 6,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "后顶部柱座",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "MirrorPattern",
+      "name": "后壳三柱镜像",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "前底角柱座截面",
+      "constraint": 3,
+      "segments": 8,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "前底角柱座",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "前中部柱座截面",
+      "constraint": 3,
+      "segments": 8,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "前中部柱座",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "前顶部柱座截面",
+      "constraint": 3,
+      "segments": 6,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "前顶部柱座",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "MirrorPattern",
+      "name": "前壳三柱镜像",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "前壳六处盲孔布局",
+      "constraint": 3,
+      "segments": 8,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "前壳六处盲孔",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "后壳六处通孔布局",
+      "constraint": 3,
+      "segments": 8,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "后壳六处通孔",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "RefPlane",
+      "name": "后座承压面",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "底角开放沉槽轮廓",
+      "constraint": 3,
+      "segments": 7,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "底角开放沉槽",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "中部开放沉槽轮廓",
+      "constraint": 3,
+      "segments": 6,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "中部开放沉槽",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "顶部开放沉槽轮廓",
+      "constraint": 3,
+      "segments": 6,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "顶部开放沉槽",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "MirrorPattern",
+      "name": "后座三槽镜像",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "Fillet",
+      "name": "六槽外缘滚圆",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "Fillet",
+      "name": "前壳柱底滚圆",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "Fillet",
+      "name": "后壳柱底滚圆",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "标识原始节点及外轮廓",
+      "constraint": 3,
+      "segments": 30,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "前壳标识凹刻",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "RefPlane",
+      "name": "隔板让位起始面",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "隔板双阶轮廓",
+      "constraint": 3,
+      "segments": 10,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "相机隔板双阶让位",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "RefPlane",
+      "name": "筋台修剪起始面",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "降台限界",
+      "constraint": 3,
+      "segments": 6,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "相机中心筋降台",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "RefPlane",
+      "name": "颈窗分型面",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ProfileFeature",
+      "name": "颈窗双槽轮廓",
+      "constraint": 3,
+      "segments": 16,
+      "error": 0,
+      "warning": false
+    },
+    {
+      "type": "ICE",
+      "name": "相机颈窗及双侧圆底槽",
+      "error": 0,
+      "warning": false
+    }
+  ],
+  "error": 0,
+  "warning": 0,
+  "export": "c1b6152f90478de2e8c4d452a8b2d48530383517d9d997d1c900d79b9ed16092"
+}
