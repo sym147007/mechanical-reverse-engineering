@@ -1,5 +1,9 @@
 # 02 相机选配胸甲工作案例
 
+**范围声明**　本次公开的 OpenArm 项目中，只有 02 采用了拉伸凸台、拉伸切除、抽壳、到面终止和原生镜像等组成的这套完整工程师建模方案。其余零件暂未采用。文中“上一候选”指 02 自己的旧版。原型来自 [Enactic OpenArm](https://github.com/enactic/openarm) 的 [硬件仓库](https://github.com/enactic/openarm_hardware) 所列 v2 CAD。选配文件与安装顺序见[头部相机说明](https://docs.openarm.dev/hardware/openarm-2.0/general/)。
+
+本件以独立 STEP 为输入。按 [逐面复算](geometry-inference.md#02-底角孔逐面复算) 可从 B1 与 B2 的圆柱、裁剪边和封底面推导共轴孔的直径与深度。STL 章节提供独立的网格推断方法。
+
 本案例整理已有工程重建记录，原记录日期为 2026 年 12 月 14 日，软件环境为 SOLIDWORKS 2024 SP0.1。长度 mm、面积 mm²、体积 mm³。此次技能封装复制文件并核对身份，CAD 验证结果沿用该版记录。
 
 ## 样本与可追溯输入

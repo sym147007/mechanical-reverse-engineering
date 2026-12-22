@@ -11,16 +11,16 @@
       "sha256": "253ad3f89603e728abfa60c36fbcaf8225cf55c1eab12725f19fb3d74d647f3a"
     },
     "NOTICE.md": {
-      "bytes": 2063,
-      "sha256": "6ffec4b9938485ef837451ddff9106731057cef08db5056069011d7d3950b07d"
+      "bytes": 2384,
+      "sha256": "ee76578d33fbd9d27057825dea545fe8f9945f0ab1e944ffc65e2ab4a326569d"
     },
     "README.md": {
-      "bytes": 5854,
-      "sha256": "d924e1be215ffaf277494c67c60416f50eacd75e645cebe1ba20be8ab3cc8f85"
+      "bytes": 10511,
+      "sha256": "6ae030f64a913deab37674df26900879f0ee32a377ffed0d8e657a0453bd4f3f"
     },
     "SKILL.md": {
-      "bytes": 5392,
-      "sha256": "16bce495ea184770d1d710c301c88be8e3b789f3cf800951ef6400c749c659b9"
+      "bytes": 5998,
+      "sha256": "5cdd0b9c45e6bd7669f060e2375f13a94850ef05ce6493a627b5f5231345f729"
     },
     "agents/openai.yaml": {
       "bytes": 379,
@@ -98,6 +98,10 @@
       "bytes": 2250838,
       "sha256": "7992c277d53aba658eae81db96da881f4d3bff051c7dabf99da5c8d1effe42a1"
     },
+    "assets/templates/geometry-record.md": {
+      "bytes": 2050,
+      "sha256": "ce9bf5388b515ab3ee8c479c4cee9179521851dada8e5818bddc6532114d2fdf"
+    },
     "assets/templates/manufacturing-release.md": {
       "bytes": 2544,
       "sha256": "a960e5db0540230dbffe6ed34568d1d485365bf0787ccb3f00bb7e9fb17a3365"
@@ -107,28 +111,32 @@
       "sha256": "8d348dbad9a2265c24e6332cc826d8f5fefe41696d977e527a86c388380438f8"
     },
     "assets/templates/validation-plan.md": {
-      "bytes": 2584,
-      "sha256": "39ae06700b47ab7a1bda827030dd7eb1d40e30cc21a4f2aa1ab05be5caeac683"
+      "bytes": 3075,
+      "sha256": "35fc50692fb2e198a4472b1cc80b0741864edbb978d650586b767127910e04ee"
     },
     "references/example-02.md": {
-      "bytes": 10219,
-      "sha256": "3baa73ec76624465a3385bf01d16650c0beea6dee1c1b6928febe588146617e8"
+      "bytes": 10975,
+      "sha256": "34d93701e4f6311c917fb0eb6df67eb40c36e01c090b085cffe38d2c91789631"
+    },
+    "references/geometry-inference.md": {
+      "bytes": 15991,
+      "sha256": "fa5c3749d3332cc9fa031c43b6200794c18851a8d52552f087e9fcc70b991217"
     },
     "references/manufacturing.md": {
       "bytes": 6632,
       "sha256": "8da9e991c2d9819d7a281f012be34ba4340fb6b863388dad48ad4f403e9f120b"
     },
     "references/solidworks.md": {
-      "bytes": 6863,
-      "sha256": "f5f42a967a8809999a237421120e3d4acfca74d487bc27efd9fc102ec3b1b0e4"
+      "bytes": 13757,
+      "sha256": "1c7468409c3be8f55b4aeb55f9ee2a6d20f20b9757b9e9e33ff838189e0a9896"
     },
     "references/verification.md": {
       "bytes": 7871,
       "sha256": "625bd55ff0e4a6cfc562ceb7c36ac95bdba15632f27c3fae72d607a8f0223a6d"
     },
     "references/workflow.md": {
-      "bytes": 7872,
-      "sha256": "7a92c74cdda72e4600a8ca6240221a7b086eec4f744390c0f8f8f4bd9a1c6f6b"
+      "bytes": 8179,
+      "sha256": "ab8325af89ad63d3b29f61d2f791fb0f1f5e57f6cb6544372ccfdaab625b5be3"
     },
     "scripts/evidence_manifest.py": {
       "bytes": 6547,
