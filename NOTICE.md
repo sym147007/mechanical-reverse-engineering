@@ -16,3 +16,5 @@ Source Location: https://github.com/sym147007/mechanical-reverse-engineering
 2026 年 12 月 14 日，项目以 Enactic 的 OpenArm 2.0 相机选配胸甲 STEP 为依据，重新建立双实体参数化特征树、共享接口尺寸和相切轮廓。2026 年 12 月 22 日，sym147007 将原始 STEP、可编辑零件、中性格式、复核数据与工程逆向工作流一并发布。来源和文件对应关系见[示例资产索引](assets/example-02/provenance.md)。
 
 2026-12-22 — Version 1.1.0 documents SolidWorks handoff criteria, STEP and STL inference, and the scope of the single OpenArm case. It adds a face-level calculation and a geometry record template. [Enactic OpenArm](https://github.com/enactic/openarm) · [OpenArm Hardware](https://github.com/enactic/openarm_hardware)
+
+2026-12-22 — Version 1.1.1 publishes the full twelve-stage workflow, decision criteria, handoff requirements and measured scope of the OpenArm 02 case directly in the repository README.
